@@ -20,7 +20,7 @@
   <sub>Matrix gözlüğü: <i>quake</i> başlığı, 2002'deki başlık adlarından yağan kod yağmurunun içinde</sub>
 </p>
 
-## [Ekşi Universe nedir?](#ekşi-universe)
+## Ekşi Universe nedir?
 
 2002 yılında ekşi sözlük'ün kurucusu [Sedat Kapanoğlu](https://ssg.dev/), sözlükteki başlıkların birbirine verdiği `(bkz: ...)` referanslarını tek bir dev haritada çizer. Haritada her daire bir başlık, her yeşil çizgi bir bkz. Dairenin büyüklüğü o başlığın o güne kadar kaç kez bkz aldığını gösteriyor. Çizim Delphi ile yazılmış bir programla üretildi ve bir PostScript dosyası olarak saklanır. O dosya da 8K duvar kağıdı hali de bugün hala duruyor.
 
@@ -32,7 +32,7 @@ Ben de bu 2002 haritasını, [Claude Code](https://claude.com/claude-code) yard�
   <sub>2002 çiziminin 8K duvar kağıdından bir kesit</sub>
 </p>
 
-### [Sayılarla 2002 evreni](#istatistikler)
+### Sayılarla 2002 evreni
 
 | Ölçü                                |                                Değer |
 | ----------------------------------- | -----------------------------------: |
@@ -47,7 +47,7 @@ Ben de bu 2002 haritasını, [Claude Code](https://claude.com/claude-code) yard�
 
 2002 çizimi her bkz'yi çizmiyordu; yalnızca belli bir büyüklüğün üstündeki başlıklardan çıkan bkz'ler çizgi olarak görünüyor. Bir başlığın 2002'de kaç kez bkz aldığı ise dairenin yarıçapından hesaplanıyor. Orijinal kodda yarıçap `bkz sayısı / 2 + 2` olduğu için sonuç tek bir sayı değil, _84–85_ gibi bir aralık.
 
-## [Klasör yapısı](#klasör-yapisi)
+## Klasör yapısı
 
 ```text
 eksi-universe/
@@ -91,7 +91,7 @@ eksi-universe/
 └── tsconfig.json
 ```
 
-## [Kullanım](#kullanım)
+## Kullanım
 
 ### Gezinme ve arama
 
@@ -120,7 +120,7 @@ eksi-universe/
   | <kbd>+</kbd> / <kbd>-</kbd> | yakınlaştır / uzaklaştır     |
   | <kbd>0</kbd>                | tümünü göster                |
 
-### [Matrix gözlüğü](#matrix-gözlüğü)
+### Matrix gözlüğü
 
 - **Yağmur:** Kod yağmuru rastgele harflerden değil, 2002'deki başlık adlarından yağıyor. Ara sıra bir başlığın adı düşüp tam kendi düğümünün üstüne iniyor ve inerken okunur hale geliyor. Düşen bir ada tıklayınca o başlık açılıyor.
 - **Seçili başlık:** Bir başlık seçince bkz verdiği başlıkların adları yağıp hedeflerine iniyor. Bkz'ler de kaynaktan hedefe akan küçük paketler olarak görünüyor. Böylece bkz'nin yönü ilk kez gözle görülür oluyor.
@@ -167,14 +167,14 @@ npm run dev
 
 Ardından tarayıcıda <http://localhost:5173> adresini aç. `npm run dev` TypeScript'i izleme kipinde derler ve `site/` klasörünü sunar.
 
-## [Lisans](#lisans)
+## Lisans
 
 - **Kod:** [MIT LICENSE](LICENSE). Kullanabilir, değiştirebilir ve dağıtabilirsin.
 - **2002 verisi ve görseller:** PostScript dosyası, 8K duvar kağıdı, ondan türetilen görseller ve `universe.json` Sedat Kapanoğlu'na aittir. Bu depoda onun izniyle yayınlanmıştır ve MIT kapsamında **değildir**. Ayrıntılar [NOTICE.md](NOTICE.md) dosyasında.
 - **Yazı tipi:** Source Sans 3, [SIL Open Font License 1.1](site/fonts/OFL.txt).
 - "ekşi sözlük" ekşi teknoloji ve bilişim a.ş.'nin tescilli markasıdır. Bu proje resmi bir ekşi sözlük ürünü değildir.
 
-## [Katkı ve sorun bildirme](#katkı-ve-sorun-bildirme)
+## Katkı ve sorun bildirme
 
 Siteyi bütün telefon, tablet ve katlanabilir cihazlarda deneme imkânım olmadı. Kendi cihazında bir tuhaflık görürsen lütfen [ayrıntılı bir issue aç](https://github.com/sonergonul/eksi-universe/issues/new/choose). Cihaz modeli, işletim sistemi ve tarayıcı sürümü ile bir ekran görüntüsü sorunu bulmamı çok kolaylaştırır.
 
