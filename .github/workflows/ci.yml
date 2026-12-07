@@ -14,7 +14,7 @@
 #   python ──┘
 #   Pull request'lerde yalnızca web ve python çalışır; site yayınlanmaz.
 
-name: denetle ve yayınla
+name: CI/CD
 
 on:
   push:

@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://sonergonul.github.io/eksi-universe/"><b>sonergonul.github.io/eksi-universe</b></a>
   <br><br>
-  <a href="https://github.com/sonergonul/eksi-universe/actions/workflows/ci.yml"><img src="https://github.com/sonergonul/eksi-universe/actions/workflows/ci.yml/badge.svg" alt="denetle ve yayınla"></a>
+  <a href="https://github.com/sonergonul/eksi-universe/actions/workflows/ci.yml"><img src="https://github.com/sonergonul/eksi-universe/actions/workflows/ci.yml/badge.svg" alt="CI/CD"></a>
 </p>
 
 <p align="center">
