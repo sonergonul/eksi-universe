@@ -127,7 +127,7 @@ eksi-universe/
 - **Görünüm:** Düğümler harflere dönüşüyor, panel terminale dönüşüyor, geçişlerde kısa bir parazit efekti var.
 - **Sürpriz:** 2002 verisinde gerçekten "matrix" ve "matrix gozlugu" başlıkları var. Bunları ekşi ya da 2002 temasında açınca kırmızı hap / mavi hap seçimi çıkıyor. Aramaya "matrix" yazınca da gözlüğü takma önerisi geliyor.
 
-## [Telefon, tablet ve katlanabilir ekranlarda](#mobil-gorunum)
+## Telefon, tablet ve katlanabilir ekranlarda
 
 <table>
   <tr>
@@ -154,7 +154,7 @@ eksi-universe/
 
 Gerçek cihazda tarayıcı çubukları yüzünden küçük farklar olabilir.
 
-## [Kurulum](#Kurulum)
+## Kurulum
 
 [Node.js](https://nodejs.org/) 22 ya da üstü gerekli:
 
