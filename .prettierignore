@@ -1,0 +1,8 @@
+node_modules/
+build/
+site/js/
+site/data/
+site/fonts/
+source/
+docs/
+package-lock.json

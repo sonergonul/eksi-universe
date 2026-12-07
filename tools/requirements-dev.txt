@@ -1,0 +1,10 @@
+# Python araçları için geliştirme bağımlılıkları (GitHub Actions da bunları kurar).
+#   pip install -r tools/requirements-dev.txt
+#
+# tools/extract.py yalnızca standart kütüphaneyi kullanır; aşağıdakiler doğrulama,
+# lint ve tür denetimi içindir.
+numpy==2.5.3
+pillow==13.0.0
+scipy==1.18.1
+ruff==0.16.9
+mypy==2.3.1

@@ -1,0 +1,35 @@
+# Python araçları (tools/) için ayarlar. Proje bir Python paketi değildir.
+[project]
+name = "eksi-universe-tools"
+version = "1.0.0"
+requires-python = ">=3.12"
+description = "ekşi universe PostScript çıkarıcı ve 8K doğrulayıcı"
+
+[project.optional-dependencies]
+# Yalnızca tools/verify_8k.py için gerekir; extract.py standart kütüphaneyle çalışır.
+verify = ["numpy>=2", "pillow>=11", "scipy>=1.13"]
+dev = ["ruff>=0.15", "mypy>=1.15"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["tools"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "PTH", "C4", "RUF", "PL"]
+ignore = [
+  "RUF001", "RUF002", "RUF003",  # Türkçe metinlerdeki ı, ş, – gibi karakterler bilinçli
+  "PLR0913",                     # çok parametreli fonksiyon uyarısı
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tools/tests/*" = ["PLR2004"]
+
+[tool.mypy]
+files = ["tools"]
+strict = true
+python_version = "3.12"
+
+[[tool.mypy.overrides]]
+module = ["scipy.*"]
+ignore_missing_imports = true

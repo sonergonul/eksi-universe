@@ -1,0 +1,18 @@
+# bağımlılıklar ve derleme çıktıları
+node_modules/
+site/js/
+build/
+
+# python
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# geçici dosyalar
+onizleme.svg
+*.log
+
+# işletim sistemi
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+{
+  "name": "eksi-universe",
+  "version": "1.0.0",
+  "description": "ekşi sözlük başlıkları arasındaki (bkz: ...) bağlantılarının 2002 tarihli haritası, etkileşimli olarak",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Soner Gönül (https://github.com/sonergonul)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonergonul/eksi-universe.git"
+  },
+  "homepage": "https://sonergonul.github.io/eksi-universe/",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "serve": "node scripts/dev.mjs --no-watch",
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test \"build/test/tests/**/*.test.js\"",
+    "test:py": "python -m unittest discover -s tools/tests",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:py": "ruff check tools && ruff format --check tools && mypy",
+    "check": "npm run typecheck && npm run format:check && npm test",
+    "extract": "python tools/extract.py source/eksi-universe-2002.ps -o site/data/universe.json",
+    "verify": "python tools/verify_8k.py site/data/universe.json docs/eksisozluk-99-wallpaper-8k.png"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "prettier": "^3.8.1",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ekşi universe · 2002 bkz evreni</title>
+    <meta
+      name="description"
+      content="15 eylül 2002 tarihli ekşi sözlük bkz haritası: 9.741 başlık, 1.354 bkz. etkileşimli, açık kaynak."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="ekşi universe · 2002 bkz evreni" />
+    <meta
+      property="og:description"
+      content="ekşi sözlük başlıklarının 2002'de birbirine verdiği (bkz: ...)'ların etkileşimli haritası."
+    />
+    <meta property="og:url" content="https://sonergonul.github.io/eksi-universe/" />
+    <meta property="og:image" content="https://sonergonul.github.io/eksi-universe/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="data/universe.json" as="fetch" type="application/json" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="eksi">
+    <header class="topbar">
+      <a class="brand" href="#/" aria-label="ekşi universe, evrenin tamamı">ekşi <span>universe</span></a>
+      <form class="search" id="search" role="search" autocomplete="off">
+        <input
+          id="q"
+          type="search"
+          placeholder="başlık ara: quake, amiga, icq"
+          aria-label="başlık ara"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-controls="suggest"
+          aria-expanded="false"
+          spellcheck="false"
+        />
+        <button type="submit" aria-label="ara">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4" />
+            <path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+          </svg>
+        </button>
+        <ul id="suggest" role="listbox" aria-label="öneriler" hidden></ul>
+      </form>
+      <div class="modes" role="group" aria-label="görünüm">
+        <button type="button" data-mode="eksi" aria-pressed="true">ekşi</button>
+        <button type="button" data-mode="2002" aria-pressed="false">2002</button>
+        <button
+          type="button"
+          data-mode="matrix"
+          aria-pressed="false"
+          class="matrix-btn"
+          title="matrix gözlüğü (m)"
+        >
+          <svg viewBox="0 0 32 14" width="26" height="12" aria-hidden="true">
+            <path
+              d="M1 2.5h30M2.5 2.5c0 5 1.2 9 6.2 9s6-4 6.3-7.2h2c.3 3.2 1.3 7.2 6.3 7.2s6.2-4 6.2-9"
+              fill="currentColor"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>matrix gözlüğü</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="stage" id="stage" aria-label="harita">
+        <canvas id="rain" aria-hidden="true"></canvas>
+        <canvas id="graph" role="img" aria-label="bkz evreni haritası"></canvas>
+        <div class="tooltip" id="tip" aria-hidden="true" hidden></div>
+        <div class="hud">
+          <button type="button" id="zoom-in" aria-label="yakınlaştır">+</button>
+          <button type="button" id="zoom-out" aria-label="uzaklaştır">−</button>
+          <button type="button" id="zoom-fit" aria-label="tümünü göster">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path
+                d="M1.5 5.5v-4h4M14.5 5.5v-4h-4M1.5 10.5v4h4M14.5 10.5v4h-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+          </button>
+          <label class="toggle" title="isimsiz yıldızlar"
+            ><input type="checkbox" id="stars" checked /><span class="toggle-text"
+              >isimsiz yıldızlar</span
+            ></label
+          >
+        </div>
+        <div class="loading" id="loading">evren yükleniyor…</div>
+      </section>
+      <aside class="panel" id="panel-shell" aria-label="başlık bilgisi">
+        <button
+          type="button"
+          class="sheet-handle"
+          id="sheet-handle"
+          aria-label="paneli büyüt"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true"></span>
+        </button>
+        <div class="panel-body" id="panel" aria-live="polite"></div>
+      </aside>
+    </main>
+
+    <footer class="foot">
+      <span id="stats"></span>
+      <span
+        >veri ve 2002 çizimi:
+        <a href="https://bsky.app/profile/ssg.dev" rel="noopener">sedat kapanoğlu (ssg)</a> ·
+        <a href="https://github.com/sonergonul/eksi-universe" rel="noopener">kaynak kodu</a> · resmi bir ekşi
+        sözlük ürünü değildir</span
+      >
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+# Metin dosyaları depoda LF satır sonuyla tutulur (Windows'ta da).
+* text=auto eol=lf
+
+# 2002 tarihli yazıcı çıktısı: içinde CRLF satır sonları ve PJL kontrol karakterleri var.
+# Bayt bayt korunmalı; aksi halde çıkarıcı aynı sonucu üretmez.
+*.ps binary
+
+# İkili dosyalar
+*.png binary
+*.jpg binary
+*.woff binary
+*.woff2 binary
