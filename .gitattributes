@@ -1,4 +1,4 @@
-# Metin dosyaları depoda LF satır sonuyla tutulur (Windows'ta da).
+# Metin dosyaları repoda LF satır sonuyla tutulur (Windows'ta da).
 * text=auto eol=lf
 
 # 2002 tarihli yazıcı çıktısı: içinde CRLF satır sonları ve PJL kontrol karakterleri var.

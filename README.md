@@ -22,9 +22,9 @@
 
 ## Ekşi Universe nedir?
 
-2002 yılında ekşi sözlük'ün kurucusu [Sedat Kapanoğlu](https://ssg.dev/), sözlükteki başlıkların birbirine verdiği `(bkz: ...)` referanslarını tek bir dev haritada çizer. Haritada her daire bir başlık, her yeşil çizgi bir bkz. Dairenin büyüklüğü o başlığın o güne kadar kaç kez bkz aldığını gösteriyor. Çizim Delphi ile yazılmış bir programla üretildi ve bir PostScript dosyası olarak saklanır. O dosya da 8K duvar kağıdı hali de bugün hala duruyor.
+2002 yılında ekşi sözlük'ün kurucusu [Sedat Kapanoğlu](https://ssg.dev/), sözlükteki başlıkların birbirine verdiği `(bkz: ...)` referanslarını bir haritada çizer. Haritada her daire bir başlık, her yeşil çizgi bir bkz. Dairenin büyüklüğü o başlığın o güne kadar kaç kez bkz aldığını gösterir. Çizim Delphi ile yazılmış bir [programla](https://gist.github.com/ssg/546597) üretilir ve bir [PostScript dosyası](https://bsky.app/profile/ssg.dev/post/3n3kkbghiik2z) olarak saklanır. O dosya da [8K duvar kağıdı hali](https://bsky.app/profile/ssg.dev/post/3n3ncg5yspc24) de bugün hala duruyor.
 
-Ben de bu 2002 haritasını, [Claude Code](https://claude.com/claude-code) yardımıyla tarayıcıda gezilebilir hale getirdim. PostScript dosyasındaki her daire, yazı ve çizgi tek tek okunup veriye çevrildi. Harita yakınlaştırılıp kaydırılabiliyor ve başlıklar aranabiliyor. Bir başlığa tıklayınca hangi başlıklara bkz verdiği, hangilerinden bkz aldığı görülüyor. Üç görünüm var: bugünkü ekşi sözlük renkleri, 2002 çiziminin orijinal renkleri ve matrix gözlüğü😎
+Ben de bu haritayı [Claude Code](https://claude.com/claude-code) yardımıyla tarayıcıda gezilebilir hale getirdim. PostScript dosyasındaki her daire, yazı ve çizgi tek tek okunup veriye çevrildi. Harita yakınlaştırılıp kaydırılabiliyor ve başlıklar aranabiliyor. Bir başlığa tıklayınca hangi başlıklara bkz verdiği, hangilerinden bkz aldığı görülüyor. Üç görünüm var: bugünkü ekşi sözlük renkleri, 2002 çiziminin orijinal renkleri ve matrix gözlüğü😎
 
 <p align="center">
   <img src="docs/cover.jpg" alt="2002 tarihli orijinal ekşi sözlük bkz haritasından bir kesit: siyah zemin üzerinde yeşil çizgiler ve sarı başlık adları" width="100%">
@@ -32,7 +32,7 @@ Ben de bu 2002 haritasını, [Claude Code](https://claude.com/claude-code) yard�
   <sub>2002 çiziminin 8K duvar kağıdından bir kesit</sub>
 </p>
 
-### Sayılarla 2002 evreni
+### İstatistikler
 
 | Ölçü                                |                                Değer |
 | ----------------------------------- | -----------------------------------: |
@@ -60,7 +60,7 @@ eksi-universe/
 │   ├── cover.jpg                 # 2002 çiziminden bir kesit
 │   └── eksisozluk-99-wallpaper-8k.png   # 2002 çiziminin 8K duvar kağıdı hali
 ├── scripts/
-│   └── dev.mjs                   # bağımlılıksız geliştirme sunucusu (npm run dev)
+│   └── dev.mjs                   # Geliştirme sunucusu (npm run dev)
 ├── site/                         # yayınlanan statik site; GitHub Pages bu klasörü sunar
 │   ├── index.html
 │   ├── styles.css                # üç tema ve duyarlı yerleşim
@@ -68,7 +68,7 @@ eksi-universe/
 │   │   └── universe.json         # 9.741 başlık ve 1.354 bkz; tools/extract.py üretir
 │   ├── fonts/                    # Source Sans 3 (alt küme) ve OFL lisansı
 │   ├── og.jpg                    # bağlantı paylaşım önizlemesi
-│   └── js/                       # derlenmiş TypeScript; depoda yok, npm run build üretir
+│   └── js/                       # derlenmiş TypeScript; repoda yok, npm run build üretir
 ├── source/
 │   └── eksi-universe-2002.ps     # 15 Eylül 2002 tarihli orijinal PostScript dosyası
 ├── src/                          # TypeScript kaynak kodu
@@ -105,7 +105,7 @@ eksi-universe/
 
 ### Diğer
 
-- Ana ekranda en çok bkz veren ve alan başlıklar listelenir. **rastgele başlık** düğmesi seni haritada bir yere ışınlar.
+- Ana ekranda en çok bkz veren ve alan başlıklar listelenir. **rastgele başlık** düğmesi (<kbd>r</kbd>) seni haritada bir yere ışınlar.
 - Üç tema: **ekşi** (bugünkü sitenin renkleri), **2002** (orijinal çizimin siyah zemini, yeşil çizgileri ve sarı yazıları) ve **matrix gözlüğü**.
 - **isimsiz yıldızlar** düğmesi, adı yazılı olmayan ve hiç bkz çizgisi olmayan 8.153 küçük noktayı gizleyip gösterir.
 - Telefonda harita tam ekran açılır, panel alttan kayar. Paneli tutamacından sürükleyerek ya da dokunarak açıp kapatabilirsin.
@@ -165,18 +165,18 @@ npm install
 npm run dev
 ```
 
-Ardından tarayıcıda <http://localhost:5173> adresini aç. `npm run dev` TypeScript'i izleme kipinde derler ve `site/` klasörünü sunar.
+Ardından tarayıcıda <http://localhost:5173> adresini git. `npm run dev` TypeScript'i izleme modunda derler ve `site/` klasörünü açar.
 
 ## Lisans
 
 - **Kod:** [MIT LICENSE](LICENSE). Kullanabilir, değiştirebilir ve dağıtabilirsin.
-- **2002 verisi ve görseller:** PostScript dosyası, 8K duvar kağıdı, ondan türetilen görseller ve `universe.json` Sedat Kapanoğlu'na aittir. Bu depoda onun izniyle yayınlanmıştır ve MIT kapsamında **değildir**. Ayrıntılar [NOTICE.md](NOTICE.md) dosyasında.
+- **2002 verisi ve görseller:** PostScript dosyası, 8K duvar kağıdı, ondan türetilen görseller ve `universe.json` Sedat Kapanoğlu'na aittir. Bunlar MIT kapsamında **değildir**. Ayrıntılar [NOTICE.md](NOTICE.md) dosyasında.
 - **Yazı tipi:** Source Sans 3, [SIL Open Font License 1.1](site/fonts/OFL.txt).
 - "ekşi sözlük" ekşi teknoloji ve bilişim a.ş.'nin tescilli markasıdır. Bu proje resmi bir ekşi sözlük ürünü değildir.
 
 ## Katkı ve sorun bildirme
 
-Siteyi bütün telefon, tablet ve katlanabilir cihazlarda deneme imkânım olmadı. Kendi cihazında bir tuhaflık görürsen lütfen [ayrıntılı bir issue aç](https://github.com/sonergonul/eksi-universe/issues/new/choose). Cihaz modeli, işletim sistemi ve tarayıcı sürümü ile bir ekran görüntüsü sorunu bulmamı çok kolaylaştırır.
+Siteyi bütün telefon, tablet ve katlanabilir cihazlarda deneme imkanım olmadı. Kendi cihazında bir tuhaflık görürsen lütfen [ayrıntılı bir issue aç](https://github.com/sonergonul/eksi-universe/issues/new/choose). Cihaz modeli, işletim sistemi ve tarayıcı sürümü ile bir ekran görüntüsü sorunu bulmamı kolaylaştırır.
 
 Her türlü iyileştirme için pull request'lere açığım.
 

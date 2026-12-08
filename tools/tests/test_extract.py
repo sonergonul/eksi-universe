@@ -107,7 +107,7 @@ COMMITTED = ROOT / "site" / "data" / "universe.json"
 
 @unittest.skipUnless(SOURCE.exists() and COMMITTED.exists(), "kaynak dosyalar yok")
 class RealFileTest(unittest.TestCase):
-    """Depodaki veri, kaynak PostScript'ten yeniden üretilebilir olmalı."""
+    """Repodaki veri, kaynak PostScript'ten yeniden üretilebilir olmalı."""
 
     def test_output_matches_committed_json(self) -> None:
         universe, report, _page = extract.extract(SOURCE)

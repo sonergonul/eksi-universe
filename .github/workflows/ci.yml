@@ -6,7 +6,7 @@
 #   job (iş)            : kendi temiz sanal makinesinde çalışan adımlar grubu. İşler aynı anda başlar;
 #                         "needs" ile sıraya konur.
 #   step (adım)         : bir iş içindeki tek komut ("run") ya da hazır bir eylem ("uses").
-#   uses: x/y@v7        : GitHub'daki x/y deposunda yayınlanmış hazır eylemin 7. ana sürümü.
+#   uses: x/y@v7        : GitHub'daki x/y reposunda yayınlanmış hazır eylemin 7. ana sürümü.
 #
 # Akış
 #   web ─────┐
@@ -22,7 +22,7 @@ on:
   pull_request:
   workflow_dispatch: # Actions sekmesindeki "Run workflow" düğmesiyle elle çalıştırmak için
 
-# Varsayılan olarak her iş depoyu yalnızca okuyabilir. Yazma izni yalnızca yayın işine verilir.
+# Varsayılan olarak her iş repoyu yalnızca okuyabilir. Yazma izni yalnızca yayın işine verilir.
 permissions:
   contents: read
 
@@ -36,7 +36,7 @@ jobs:
     name: site (TypeScript)
     runs-on: ubuntu-latest
     steps:
-      - name: Depoyu indir
+      - name: Repoyu indir
         uses: actions/checkout@v7
 
       - name: Node.js kur
@@ -60,7 +60,7 @@ jobs:
       - name: Siteyi derle (src/ → site/js/)
         run: npm run build
 
-      # site/js/ depoda yok (.gitignore); yayınlanacak site burada, derlemeden sonra oluşuyor.
+      # site/js/ repoda yok (.gitignore); yayınlanacak site burada, derlemeden sonra oluşuyor.
       - name: Siteyi Pages için paketle
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
@@ -71,7 +71,7 @@ jobs:
     name: veri çıkarıcı (Python)
     runs-on: ubuntu-latest
     steps:
-      - name: Depoyu indir
+      - name: Repoyu indir
         uses: actions/checkout@v7
 
       - name: Python kur
@@ -104,7 +104,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       pages: write # Pages'e yayın yapabilmek için
-      id-token: write # yayının bu depodan geldiğini doğrulamak için
+      id-token: write # yayının bu repodan geldiğini doğrulamak için
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }} # Actions özetinde sitenin linki görünür

@@ -1,6 +1,6 @@
 # Üçüncü taraf içerik ve lisanslar
 
-Bu depodaki **kod** MIT lisansıyla yayınlanmıştır (bkz. [LICENSE](LICENSE)).
+Bu repodaki **kod** MIT lisansıyla yayınlanmıştır (bkz. [LICENSE](LICENSE)).
 Aşağıdaki içerikler kodun parçası değildir ve **MIT kapsamında değildir**.
 
 ## 2002 verisi ve görseller — Sedat Kapanoğlu (ssg)
@@ -12,7 +12,7 @@ Aşağıdaki içerikler kodun parçası değildir ve **MIT kapsamında değildir
 | `docs/cover.jpg`, `site/og.jpg`       | 8K görselden küçültülmüş ve kırpılmış kopyalar               |
 | `site/data/universe.json`             | PostScript dosyasından `tools/extract.py` ile çıkarılan veri |
 
-2002 çizimini üreten orijinal Delphi kodu bu depoda **bulunmaz**; Sedat
+2002 çizimini üreten orijinal Delphi kodu bu repoda **bulunmaz**; Sedat
 Kapanoğlu'nun paylaştığı gist'te okunabilir:
 <https://gist.github.com/ssg/546597>
 
