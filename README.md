@@ -1,6 +1,6 @@
-<h1 align="center">
+<p align="center">
   <a href="https://sonergonul.github.io/eksi-universe/"><img src="docs/images/baslik.svg" alt="Ekşi Universe" height="72"></a>
-</h1>
+</p>
 
 <p align="center">
   <a href="https://sonergonul.github.io/eksi-universe/"><b>sonergonul.github.io/eksi-universe</b></a>
