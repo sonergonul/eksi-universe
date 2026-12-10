@@ -22,9 +22,9 @@
 
 ## Ekşi Universe nedir?
 
-2002 yılında ekşi sözlük'ün kurucusu [Sedat Kapanoğlu](https://ssg.dev/), sözlükteki başlıkların birbirine verdiği `(bkz: ...)` referanslarını bir haritada çizer. Haritada her daire bir başlık, her yeşil çizgi bir bkz. Dairenin büyüklüğü o başlığın o güne kadar kaç kez bkz aldığını gösterir. Çizim Delphi ile yazılmış bir [programla](https://gist.github.com/ssg/546597) üretilir ve bir [PostScript dosyası](https://bsky.app/profile/ssg.dev/post/3n3kkbghiik2z) olarak saklanır. O dosya da [8K duvar kağıdı hali](https://bsky.app/profile/ssg.dev/post/3n3ncg5yspc24) de bugün hala duruyor.
+2002 yılında ekşi sözlük'ün kurucusu [Sedat Kapanoğlu](https://ssg.dev/), sözlükteki başlıkların birbirine verdiği `(bkz: ...)` referanslarını bir haritada çizer. Haritada her daire bir başlık, her yeşil çizgi bir `bkz` ifade ediyordu. Dairenin büyüklüğü o başlığın o güne kadar kaç kez bkz aldığını gösterir. Çizim Delphi ile yazılmış bir [programla](https://gist.github.com/ssg/546597) üretilir ve bir [PostScript dosyası](https://bsky.app/profile/ssg.dev/post/3n3kkbghiik2z) olarak saklanır. O dosyadan da [8K duvar kağıdı hali](https://bsky.app/profile/ssg.dev/post/3n3ncg5yspc24) oluşturuldu.
 
-Ben de bu haritayı [Claude Code](https://claude.com/claude-code) yardımıyla tarayıcıda gezilebilir hale getirdim. PostScript dosyasındaki her daire, yazı ve çizgi tek tek okunup veriye çevrildi. Harita yakınlaştırılıp kaydırılabiliyor ve başlıklar aranabiliyor. Bir başlığa tıklayınca hangi başlıklara bkz verdiği, hangilerinden bkz aldığı görülüyor. Üç görünüm var: bugünkü ekşi sözlük renkleri, 2002 çiziminin orijinal renkleri ve matrix gözlüğü😎
+Ben de bu evreni [Claude Code](https://claude.com/claude-code) yardımıyla tarayıcıda gezilebilir hale getirdim. PostScript dosyasındaki her daire, yazı ve çizgi tek tek okunup veriye çevrildi. Harita yakınlaştırılıp kaydırılabiliyor ve başlıklar aranabiliyor. Bir başlığa tıklayınca hangi başlıklara bkz verdiği, hangilerinden bkz aldığı görülüyor. Üç görünüm var: bugünkü ekşi sözlük renkleri, 2002 çiziminin orijinal renkleri ve matrix gözlüğü😎
 
 <p align="center">
   <img src="docs/cover.jpg" alt="2002 tarihli orijinal ekşi sözlük bkz haritasından bir kesit: siyah zemin üzerinde yeşil çizgiler ve sarı başlık adları" width="100%">
@@ -95,7 +95,7 @@ eksi-universe/
 
 ### Gezinme ve arama
 
-- Haritayı sürükleyerek gez. Fare tekerleğiyle, çift tıklayarak ya da dokunmatik ekranda iki parmakla yakınlaştır.
+- Haritayı sürükleyerek gezebilirsin. Fare tekerleğiyle, çift tıklayarak ya da dokunmatik ekranda iki parmakla yakınlaştır.
 - Arama Türkçe karakterleri dert etmiyor: 2002 başlıkları ASCII yazıldığı için _iğrenç_ de _igrenc_ de aynı başlığı bulur.
 
 ### Başlık sayfası
@@ -108,7 +108,7 @@ eksi-universe/
 - Ana ekranda en çok bkz veren ve alan başlıklar listelenir. **rastgele başlık** düğmesi (<kbd>r</kbd>) seni haritada bir yere ışınlar.
 - Üç tema: **ekşi** (bugünkü sitenin renkleri), **2002** (orijinal çizimin siyah zemini, yeşil çizgileri ve sarı yazıları) ve **matrix gözlüğü**.
 - **isimsiz yıldızlar** düğmesi, adı yazılı olmayan ve hiç bkz çizgisi olmayan 8.153 küçük noktayı gizleyip gösterir.
-- Telefonda harita tam ekran açılır, panel alttan kayar. Paneli tutamacından sürükleyerek ya da dokunarak açıp kapatabilirsin.
+- Telefonda harita tam ekran açılır, panel alttan kayar. Paneli herhangi bir yerinden sürükleyerek ya da dokunarak açıp kapatabilirsin.
 - Klavye kısayolları:
 
   | Tuş                         | İş                           |
@@ -123,7 +123,7 @@ eksi-universe/
 ### Matrix gözlüğü
 
 - **Yağmur:** Kod yağmuru rastgele harflerden değil, 2002'deki başlık adlarından yağıyor. Ara sıra bir başlığın adı düşüp tam kendi düğümünün üstüne iniyor ve inerken okunur hale geliyor. Düşen bir ada tıklayınca o başlık açılıyor.
-- **Seçili başlık:** Bir başlık seçince bkz verdiği başlıkların adları yağıp hedeflerine iniyor. Bkz'ler de kaynaktan hedefe akan küçük paketler olarak görünüyor. Böylece bkz'nin yönü ilk kez gözle görülür oluyor.
+- **Seçili başlık:** Bir başlık seçince `bkz` verdiği başlıkların adları yağıp hedeflerine iniyor. Bkz'ler de kaynaktan hedefe akan küçük paketler olarak görünüyor. Böylece bkz'nin yönü ilk kez gözle görülür oluyor.
 - **Görünüm:** Düğümler harflere dönüşüyor, panel terminale dönüşüyor, geçişlerde kısa bir parazit efekti var.
 - **Sürpriz:** 2002 verisinde gerçekten "matrix" ve "matrix gozlugu" başlıkları var. Bunları ekşi ya da 2002 temasında açınca kırmızı hap / mavi hap seçimi çıkıyor. Aramaya "matrix" yazınca da gözlüğü takma önerisi geliyor.
 
