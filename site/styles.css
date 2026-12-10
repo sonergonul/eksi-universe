@@ -62,6 +62,8 @@ body[data-theme="matrix"] {
 }
 html {
   height: 100%;
+  /* iOS'ta sayfanın tamamı esneyip panel hareketlerini yutmasın */
+  overscroll-behavior-y: none;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -716,6 +718,17 @@ body[data-theme="matrix"] #suggest {
   }
   .panel.dragging {
     transition: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  /* Tam açık değilken her dikey hareket paneli taşır; tarayıcı kaydırmaya kalkışmasın.
+     (Kaydırma kabı olan .panel-body'ye de ayrıca yazılmalı.) */
+  .panel:not([data-sheet="full"]),
+  .panel:not([data-sheet="full"]) .panel-body {
+    touch-action: none;
+  }
+  .panel[data-sheet="collapsed"] {
+    cursor: pointer;
   }
   .sheet-handle {
     display: flex;

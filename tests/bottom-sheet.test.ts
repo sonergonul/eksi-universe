@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { sheetStops, snapTarget } from "../src/ui/bottom-sheet.js";
+import { dragMode, sheetStops, snapTarget } from "../src/ui/bottom-sheet.js";
 
 describe("sheetStops", () => {
   it("telefon yüksekliğinde üç durak sıralıdır", () => {
@@ -40,5 +40,31 @@ describe("snapTarget", () => {
   it("en uçta fırlatma en yakın durakta kalır", () => {
     assert.equal(snapTarget(stops.full, -2, stops), "full");
     assert.equal(snapTarget(stops.collapsed, 2, stops), "collapsed");
+  });
+});
+
+describe("dragMode", () => {
+  const content = { onHandle: false, scrollTop: 0, scrollable: true };
+
+  it("tam açık değilken her yerden her yöne sürükleme paneli taşır", () => {
+    for (const state of ["collapsed", "half"] as const) {
+      assert.equal(dragMode(state, { ...content, dy: -5 }), "sheet");
+      assert.equal(dragMode(state, { ...content, dy: 5 }), "sheet");
+      assert.equal(dragMode(state, { ...content, dy: 5, scrollTop: 120 }), "sheet");
+    }
+  });
+
+  it("tam açıkken en üstteki içerikte aşağı çekmek paneli indirir", () => {
+    assert.equal(dragMode("full", { ...content, dy: 4 }), "sheet");
+  });
+
+  it("tam açıkken yukarı itmek ya da kaydırılmış içerikte çekmek içeriği kaydırır", () => {
+    assert.equal(dragMode("full", { ...content, dy: -4 }), "scroll");
+    assert.equal(dragMode("full", { ...content, dy: 4, scrollTop: 80 }), "scroll");
+  });
+
+  it("tam açıkken tutamaç ve kısa içerik her zaman paneli taşır", () => {
+    assert.equal(dragMode("full", { ...content, onHandle: true, dy: -4, scrollTop: 80 }), "sheet");
+    assert.equal(dragMode("full", { ...content, scrollable: false, dy: -4 }), "sheet");
   });
 });
