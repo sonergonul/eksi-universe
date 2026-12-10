@@ -22,7 +22,7 @@
 
 ## Ekşi Universe nedir?
 
-2002 yılında ekşi sözlük'ün kurucusu [Sedat Kapanoğlu](https://ssg.dev/), sözlükteki başlıkların birbirine verdiği `(bkz: ...)` referanslarını bir haritada çizer. Haritada her daire bir başlık, her yeşil çizgi bir `bkz` ifade ediyordu. Dairenin büyüklüğü o başlığın o güne kadar kaç kez bkz aldığını gösterir. Çizim Delphi ile yazılmış bir [programla](https://gist.github.com/ssg/546597) üretilir ve bir [PostScript dosyası](https://bsky.app/profile/ssg.dev/post/3n3kkbghiik2z) olarak saklanır. O dosyadan da [8K duvar kağıdı hali](https://bsky.app/profile/ssg.dev/post/3n3ncg5yspc24) oluşturuldu.
+2002 yılında Ekşi Sözlük'ün kurucusu [Sedat Kapanoğlu](https://ssg.dev/), sözlükteki başlıkların birbirine verdiği `(bkz: ...)` referanslarını bir haritada çizer. Haritada her daire bir başlık, her yeşil çizgi bir `bkz` ifade ediyordu. Dairenin büyüklüğü o başlığın o güne kadar kaç kez bkz aldığını gösterir. Çizim Delphi ile yazılmış bir [programla](https://gist.github.com/ssg/546597) üretilir ve bir [PostScript dosyası](https://bsky.app/profile/ssg.dev/post/3n3kkbghiik2z) olarak saklanır. O dosyadan da yakın zamanda [8K duvar kağıdı hali](https://bsky.app/profile/ssg.dev/post/3n3ncg5yspc24) oluşturuldu.
 
 Ben de bu evreni [Claude Code](https://claude.com/claude-code) yardımıyla tarayıcıda gezilebilir hale getirdim. PostScript dosyasındaki her daire, yazı ve çizgi tek tek okunup veriye çevrildi. Harita yakınlaştırılıp kaydırılabiliyor ve başlıklar aranabiliyor. Bir başlığa tıklayınca hangi başlıklara bkz verdiği, hangilerinden bkz aldığı görülüyor. Üç görünüm var: bugünkü ekşi sözlük renkleri, 2002 çiziminin orijinal renkleri ve matrix gözlüğü😎
 
@@ -45,7 +45,7 @@ Ben de bu evreni [Claude Code](https://claude.com/claude-code) yardımıyla tara
 | En çok bkz alan başlık              |                  _ingilizce_ (84–85) |
 | En çok bkz veren başlık             | _bu sozlukteki en iyi entryler_ (67) |
 
-2002 çizimi her bkz'yi çizmiyordu; yalnızca belli bir büyüklüğün üstündeki başlıklardan çıkan bkz'ler çizgi olarak görünüyor. Bir başlığın 2002'de kaç kez bkz aldığı ise dairenin yarıçapından hesaplanıyor. Orijinal kodda yarıçap `bkz sayısı / 2 + 2` olduğu için sonuç tek bir sayı değil, _84–85_ gibi bir aralık.
+2002 çizimi her bkz'yi çizmiyordu; yalnızca belli bir büyüklüğün üstündeki başlıklardan çıkan bkz'ler çizgi olarak görünüyor. Bir başlığın 2002'de kaç kez bkz aldığı ise dairenin yarıçapından hesaplanıyor. [Orijinal kodda](https://gist.github.com/ssg/546597) yarıçap `bkz sayısı / 2 + 2` olduğu için sonuç tek bir sayı değil, bu yüzden _84–85_ gibi bir aralık yazdım.
 
 ## Klasör yapısı
 
@@ -96,12 +96,12 @@ eksi-universe/
 ### Gezinme ve arama
 
 - Haritayı sürükleyerek gezebilirsin. Fare tekerleğiyle, çift tıklayarak ya da dokunmatik ekranda iki parmakla yakınlaştır.
-- Arama Türkçe karakterleri dert etmiyor: 2002 başlıkları ASCII yazıldığı için _iğrenç_ de _igrenc_ de aynı başlığı bulur.
+- Arama Türkçe karakterleri dert etmiyor: 2002 başlıkları [ASCII](https://tr.wikipedia.org/wiki/ASCII) yazıldığı için _iğrenç_ de _igrenc_ de aynı başlığı bulur.
 
 ### Başlık sayfası
 
 - Bir başlığa tıklayınca panelde 2002'de kaç kez bkz aldığı, bkz verdiği ve bkz aldığı başlıklar listelenir.
-- Her başlığın kendi linki var (`#/b/quake` gibi). **linki kopyala** ile paylaşabilir, **ekşi sözlük'te ara** ile başlığın bugünkü haline bakabilirsin.
+- Her başlığın kendi linki var ([`#/b/quake`](https://sonergonul.github.io/eksi-universe/#/b/quake) gibi). **linki kopyala** ile paylaşabilir, **ekşi sözlük'te ara** ile başlığın bugünkü haline bakabilirsin.
 
 ### Diğer
 
@@ -165,7 +165,7 @@ npm install
 npm run dev
 ```
 
-Ardından tarayıcıda <http://localhost:5173> adresini git. `npm run dev` TypeScript'i izleme modunda derler ve `site/` klasörünü açar.
+Ardından tarayıcıda <http://localhost:5173> adresine git. `npm run dev` TypeScript'i izleme modunda derler ve `site/` klasörünü açar.
 
 ## Lisans
 
