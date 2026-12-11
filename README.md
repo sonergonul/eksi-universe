@@ -100,7 +100,7 @@ eksi-universe/
 
 ### Başlık sayfası
 
-- Bir başlığa tıklayınca panelde 2002'de kaç kez bkz aldığı, bkz verdiği ve bkz aldığı başlıklar listelenir.
+- Bir başlığa tıklayınca panelde 2002'de kaç kez bkz aldığı (yarıçap üzerinden hesaplanır), bkz verdiği ve bkz aldığı başlıklar listelenir.
 - Her başlığın kendi linki var ([`#/b/quake`](https://sonergonul.github.io/eksi-universe/#/b/quake) gibi). **linki kopyala** ile paylaşabilir, **ekşi sözlük'te ara** ile başlığın bugünkü haline bakabilirsin.
 
 ### Diğer
