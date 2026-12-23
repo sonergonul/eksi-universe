@@ -1,0 +1,3642 @@
+{
+ "videolar": [
+  {
+   "dosya": "windows/masaustu/hd-1280x720/eksi-gece-60fps.mp4",
+   "boyut": 1819710,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.269,
+   "olagan_degisim": 0.152,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/hd-1280x720/eksi-gece-30fps.mp4",
+   "boyut": 1471338,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.367,
+   "olagan_degisim": 0.314,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/hd-1280x720/eksi-gunduz-60fps.mp4",
+   "boyut": 1499881,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.15,
+   "olagan_degisim": 0.076,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/hd-1280x720/eksi-gunduz-30fps.mp4",
+   "boyut": 1205541,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.225,
+   "olagan_degisim": 0.185,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/hd-1280x720/2002-60fps.mp4",
+   "boyut": 2438854,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.383,
+   "olagan_degisim": 0.17,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/hd-1280x720/2002-30fps.mp4",
+   "boyut": 1946888,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.523,
+   "olagan_degisim": 0.294,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/hd-1280x720/matrix-60fps.mp4",
+   "boyut": 5877154,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.44,
+   "olagan_degisim": 0.373,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/hd-1280x720/matrix-30fps.mp4",
+   "boyut": 4630112,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.725,
+   "olagan_degisim": 0.654,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/eksi-gece-60fps.mp4",
+   "boyut": 4204945,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.247,
+   "olagan_degisim": 0.16,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/eksi-gece-30fps.mp4",
+   "boyut": 3273001,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.333,
+   "olagan_degisim": 0.273,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/eksi-gunduz-60fps.mp4",
+   "boyut": 3400996,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.123,
+   "olagan_degisim": 0.077,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/eksi-gunduz-30fps.mp4",
+   "boyut": 2716153,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.177,
+   "olagan_degisim": 0.128,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/2002-60fps.mp4",
+   "boyut": 5261474,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.371,
+   "olagan_degisim": 0.165,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/2002-30fps.mp4",
+   "boyut": 4053493,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.52,
+   "olagan_degisim": 0.261,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/matrix-60fps.mp4",
+   "boyut": 10639370,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.406,
+   "olagan_degisim": 0.354,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/full-hd-1920x1080/matrix-30fps.mp4",
+   "boyut": 8319751,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.67,
+   "olagan_degisim": 0.656,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/eksi-gece-60fps.mp4",
+   "boyut": 11107526,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.197,
+   "olagan_degisim": 0.152,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/eksi-gece-30fps.mp4",
+   "boyut": 8773456,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.285,
+   "olagan_degisim": 0.246,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/eksi-gunduz-60fps.mp4",
+   "boyut": 9163872,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.097,
+   "olagan_degisim": 0.072,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/eksi-gunduz-30fps.mp4",
+   "boyut": 7489688,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.145,
+   "olagan_degisim": 0.12,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/2002-60fps.mp4",
+   "boyut": 13789068,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.287,
+   "olagan_degisim": 0.156,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/2002-30fps.mp4",
+   "boyut": 11058553,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.411,
+   "olagan_degisim": 0.257,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/matrix-60fps.mp4",
+   "boyut": 25158117,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.393,
+   "olagan_degisim": 0.347,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/4k-uhd-3840x2160/matrix-30fps.mp4",
+   "boyut": 19317735,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.645,
+   "olagan_degisim": 0.644,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/eksi-gece-60fps.mp4",
+   "boyut": 13417197,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.295,
+   "olagan_degisim": 0.133,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/eksi-gece-30fps.mp4",
+   "boyut": 8954554,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.359,
+   "olagan_degisim": 0.227,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/eksi-gunduz-60fps.mp4",
+   "boyut": 10129765,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.216,
+   "olagan_degisim": 0.061,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/eksi-gunduz-30fps.mp4",
+   "boyut": 6730861,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.2,
+   "olagan_degisim": 0.109,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/2002-60fps.mp4",
+   "boyut": 21399452,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.561,
+   "olagan_degisim": 0.138,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/2002-30fps.mp4",
+   "boyut": 14346224,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.591,
+   "olagan_degisim": 0.249,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/matrix-60fps.mp4",
+   "boyut": 44590017,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.643,
+   "olagan_degisim": 0.32,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/8k-uhd-7680x4320/matrix-30fps.mp4",
+   "boyut": 31521663,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.806,
+   "olagan_degisim": 0.609,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/eksi-gece-60fps.mp4",
+   "boyut": 6369416,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.213,
+   "olagan_degisim": 0.159,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/eksi-gece-30fps.mp4",
+   "boyut": 5132444,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.312,
+   "olagan_degisim": 0.25,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/eksi-gunduz-60fps.mp4",
+   "boyut": 5250686,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.099,
+   "olagan_degisim": 0.068,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/eksi-gunduz-30fps.mp4",
+   "boyut": 4252203,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.164,
+   "olagan_degisim": 0.12,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/2002-60fps.mp4",
+   "boyut": 8367173,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.334,
+   "olagan_degisim": 0.175,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/2002-30fps.mp4",
+   "boyut": 7023590,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.477,
+   "olagan_degisim": 0.281,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/matrix-60fps.mp4",
+   "boyut": 19746435,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.397,
+   "olagan_degisim": 0.381,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/ultrawide-3440x1440/matrix-30fps.mp4",
+   "boyut": 15414324,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.654,
+   "olagan_degisim": 0.635,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/eksi-gece-60fps.mp4",
+   "boyut": 4152753,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.33,
+   "olagan_degisim": 0.227,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/eksi-gece-30fps.mp4",
+   "boyut": 3339959,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.445,
+   "olagan_degisim": 0.372,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/eksi-gunduz-60fps.mp4",
+   "boyut": 3470227,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.176,
+   "olagan_degisim": 0.121,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/eksi-gunduz-30fps.mp4",
+   "boyut": 2800775,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.247,
+   "olagan_degisim": 0.197,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/2002-60fps.mp4",
+   "boyut": 5130844,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.467,
+   "olagan_degisim": 0.212,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/2002-30fps.mp4",
+   "boyut": 4160199,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.635,
+   "olagan_degisim": 0.336,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/matrix-60fps.mp4",
+   "boyut": 9711519,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.442,
+   "olagan_degisim": 0.418,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-full-hd-1080x1920/matrix-30fps.mp4",
+   "boyut": 7475518,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.638,
+   "olagan_degisim": 0.637,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/eksi-gece-60fps.mp4",
+   "boyut": 12081881,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.265,
+   "olagan_degisim": 0.21,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/eksi-gece-30fps.mp4",
+   "boyut": 9095964,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.379,
+   "olagan_degisim": 0.327,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/eksi-gunduz-60fps.mp4",
+   "boyut": 9868395,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.141,
+   "olagan_degisim": 0.116,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/eksi-gunduz-30fps.mp4",
+   "boyut": 7864456,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.207,
+   "olagan_degisim": 0.179,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/2002-60fps.mp4",
+   "boyut": 15103935,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.382,
+   "olagan_degisim": 0.213,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/2002-30fps.mp4",
+   "boyut": 11600968,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.524,
+   "olagan_degisim": 0.32,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/matrix-60fps.mp4",
+   "boyut": 22749249,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.416,
+   "olagan_degisim": 0.399,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/masaustu/dikey-4k-uhd-2160x3840/matrix-30fps.mp4",
+   "boyut": 15585298,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.578,
+   "olagan_degisim": 0.584,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/eksi-gece-60fps.mp4",
+   "boyut": 8502016,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.197,
+   "olagan_degisim": 0.141,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/eksi-gece-30fps.mp4",
+   "boyut": 6761542,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.295,
+   "olagan_degisim": 0.255,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/eksi-gunduz-60fps.mp4",
+   "boyut": 7089297,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.105,
+   "olagan_degisim": 0.076,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/eksi-gunduz-30fps.mp4",
+   "boyut": 5805633,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.169,
+   "olagan_degisim": 0.138,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/2002-60fps.mp4",
+   "boyut": 10467114,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.341,
+   "olagan_degisim": 0.169,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/2002-30fps.mp4",
+   "boyut": 8466214,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.47,
+   "olagan_degisim": 0.307,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/matrix-60fps.mp4",
+   "boyut": 18853685,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.416,
+   "olagan_degisim": 0.357,
+   "sorunlar": []
+  },
+  {
+   "dosya": "windows/dizustu/2880x1800/matrix-30fps.mp4",
+   "boyut": 14284521,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.658,
+   "olagan_degisim": 0.662,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/eksi-gece-60fps.mp4",
+   "boyut": 19237280,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.23,
+   "olagan_degisim": 0.218,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/eksi-gece-30fps.mp4",
+   "boyut": 13152534,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.36,
+   "olagan_degisim": 0.351,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/eksi-gunduz-60fps.mp4",
+   "boyut": 22354424,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.119,
+   "olagan_degisim": 0.111,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/eksi-gunduz-30fps.mp4",
+   "boyut": 15065153,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.191,
+   "olagan_degisim": 0.18,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/2002-60fps.mp4",
+   "boyut": 26693508,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.249,
+   "olagan_degisim": 0.234,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/2002-30fps.mp4",
+   "boyut": 18578859,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.384,
+   "olagan_degisim": 0.367,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/matrix-60fps.mp4",
+   "boyut": 30319253,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.515,
+   "olagan_degisim": 0.319,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/masaustu/studio-display-5120x2880/matrix-30fps.mp4",
+   "boyut": 23822308,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.743,
+   "olagan_degisim": 0.588,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/eksi-gece-60fps.mp4",
+   "boyut": 9239220,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.241,
+   "olagan_degisim": 0.177,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/eksi-gece-30fps.mp4",
+   "boyut": 7316897,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.345,
+   "olagan_degisim": 0.299,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/eksi-gunduz-60fps.mp4",
+   "boyut": 7652655,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.111,
+   "olagan_degisim": 0.084,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/eksi-gunduz-30fps.mp4",
+   "boyut": 6217836,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.177,
+   "olagan_degisim": 0.142,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/2002-60fps.mp4",
+   "boyut": 11365121,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.344,
+   "olagan_degisim": 0.191,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/2002-30fps.mp4",
+   "boyut": 9148914,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.477,
+   "olagan_degisim": 0.306,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/matrix-60fps.mp4",
+   "boyut": 20408600,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.364,
+   "olagan_degisim": 0.347,
+   "sorunlar": []
+  },
+  {
+   "dosya": "macos/dizustu/macbook-pro-14-3024x1986/matrix-30fps.mp4",
+   "boyut": 15921340,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.61,
+   "olagan_degisim": 0.626,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/eksi-gece-60fps.webm",
+   "boyut": 1002888,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.298,
+   "olagan_degisim": 0.111,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/eksi-gece-30fps.webm",
+   "boyut": 769577,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.412,
+   "olagan_degisim": 0.267,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/eksi-gunduz-60fps.webm",
+   "boyut": 815861,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.21,
+   "olagan_degisim": 0.054,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/eksi-gunduz-30fps.webm",
+   "boyut": 628738,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.296,
+   "olagan_degisim": 0.137,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/2002-60fps.webm",
+   "boyut": 1533049,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.332,
+   "olagan_degisim": 0.111,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/2002-30fps.webm",
+   "boyut": 1177959,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.467,
+   "olagan_degisim": 0.249,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/matrix-60fps.webm",
+   "boyut": 3729208,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.718,
+   "olagan_degisim": 0.27,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/hd-1280x720/matrix-30fps.webm",
+   "boyut": 2749975,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.979,
+   "olagan_degisim": 0.544,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/eksi-gece-60fps.webm",
+   "boyut": 2329580,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.256,
+   "olagan_degisim": 0.138,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/eksi-gece-30fps.webm",
+   "boyut": 1702017,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.348,
+   "olagan_degisim": 0.244,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/eksi-gunduz-60fps.webm",
+   "boyut": 1828417,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.154,
+   "olagan_degisim": 0.059,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/eksi-gunduz-30fps.webm",
+   "boyut": 1341157,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.213,
+   "olagan_degisim": 0.124,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/2002-60fps.webm",
+   "boyut": 3367344,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.301,
+   "olagan_degisim": 0.139,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/2002-30fps.webm",
+   "boyut": 2506604,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.475,
+   "olagan_degisim": 0.245,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/matrix-60fps.webm",
+   "boyut": 7102066,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.599,
+   "olagan_degisim": 0.279,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/full-hd-1920x1080/matrix-30fps.webm",
+   "boyut": 5229575,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.846,
+   "olagan_degisim": 0.567,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/eksi-gece-60fps.webm",
+   "boyut": 5986876,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.198,
+   "olagan_degisim": 0.151,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/eksi-gece-30fps.webm",
+   "boyut": 4305609,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.297,
+   "olagan_degisim": 0.245,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/eksi-gunduz-60fps.webm",
+   "boyut": 4821238,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.116,
+   "olagan_degisim": 0.071,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/eksi-gunduz-30fps.webm",
+   "boyut": 3452593,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.167,
+   "olagan_degisim": 0.127,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/2002-60fps.webm",
+   "boyut": 9269002,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.234,
+   "olagan_degisim": 0.145,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/2002-30fps.webm",
+   "boyut": 6695316,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.369,
+   "olagan_degisim": 0.255,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/matrix-60fps.webm",
+   "boyut": 18342534,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.506,
+   "olagan_degisim": 0.302,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/4k-uhd-3840x2160/matrix-30fps.webm",
+   "boyut": 13234399,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.72,
+   "olagan_degisim": 0.605,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/eksi-gece-60fps.webm",
+   "boyut": 13418511,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.295,
+   "olagan_degisim": 0.133,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/eksi-gece-30fps.webm",
+   "boyut": 8955132,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.359,
+   "olagan_degisim": 0.227,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/eksi-gunduz-60fps.webm",
+   "boyut": 10131060,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.216,
+   "olagan_degisim": 0.061,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/eksi-gunduz-30fps.webm",
+   "boyut": 6731426,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.2,
+   "olagan_degisim": 0.109,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/2002-60fps.webm",
+   "boyut": 21400817,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.561,
+   "olagan_degisim": 0.138,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/2002-30fps.webm",
+   "boyut": 14346806,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.591,
+   "olagan_degisim": 0.249,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/matrix-60fps.webm",
+   "boyut": 44591450,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.643,
+   "olagan_degisim": 0.32,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/8k-uhd-7680x4320/matrix-30fps.webm",
+   "boyut": 31522298,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.806,
+   "olagan_degisim": 0.609,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/eksi-gece-60fps.webm",
+   "boyut": 3314271,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.288,
+   "olagan_degisim": 0.142,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/eksi-gece-30fps.webm",
+   "boyut": 2450722,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.441,
+   "olagan_degisim": 0.238,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/eksi-gunduz-60fps.webm",
+   "boyut": 2652824,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.165,
+   "olagan_degisim": 0.059,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/eksi-gunduz-30fps.webm",
+   "boyut": 1968284,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.309,
+   "olagan_degisim": 0.108,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/2002-60fps.webm",
+   "boyut": 5292105,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.364,
+   "olagan_degisim": 0.162,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/2002-30fps.webm",
+   "boyut": 3892242,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.567,
+   "olagan_degisim": 0.263,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/matrix-60fps.webm",
+   "boyut": 13180420,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.56,
+   "olagan_degisim": 0.319,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/ultrawide-3440x1440/matrix-30fps.webm",
+   "boyut": 9516771,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.849,
+   "olagan_degisim": 0.576,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/eksi-gece-60fps.webm",
+   "boyut": 2316834,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.331,
+   "olagan_degisim": 0.209,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/eksi-gece-30fps.webm",
+   "boyut": 1746006,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.446,
+   "olagan_degisim": 0.359,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/eksi-gunduz-60fps.webm",
+   "boyut": 1849001,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.215,
+   "olagan_degisim": 0.094,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/eksi-gunduz-30fps.webm",
+   "boyut": 1406110,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.301,
+   "olagan_degisim": 0.178,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/2002-60fps.webm",
+   "boyut": 3406070,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.366,
+   "olagan_degisim": 0.198,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/2002-30fps.webm",
+   "boyut": 2571263,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.509,
+   "olagan_degisim": 0.32,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/matrix-60fps.webm",
+   "boyut": 6708826,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.561,
+   "olagan_degisim": 0.351,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-full-hd-1080x1920/matrix-30fps.webm",
+   "boyut": 4854617,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.788,
+   "olagan_degisim": 0.606,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/eksi-gece-60fps.webm",
+   "boyut": 6756921,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.263,
+   "olagan_degisim": 0.215,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/eksi-gece-30fps.webm",
+   "boyut": 4885771,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.382,
+   "olagan_degisim": 0.334,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/eksi-gunduz-60fps.webm",
+   "boyut": 5418739,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.167,
+   "olagan_degisim": 0.114,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/eksi-gunduz-30fps.webm",
+   "boyut": 3960804,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.238,
+   "olagan_degisim": 0.192,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/2002-60fps.webm",
+   "boyut": 10117898,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.298,
+   "olagan_degisim": 0.201,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/2002-30fps.webm",
+   "boyut": 7385918,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.435,
+   "olagan_degisim": 0.316,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/matrix-60fps.webm",
+   "boyut": 17377846,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.471,
+   "olagan_degisim": 0.363,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/masaustu/dikey-4k-uhd-2160x3840/matrix-30fps.webm",
+   "boyut": 12436501,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.635,
+   "olagan_degisim": 0.57,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/eksi-gece-60fps.webm",
+   "boyut": 4580596,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.203,
+   "olagan_degisim": 0.126,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/eksi-gece-30fps.webm",
+   "boyut": 3309696,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.295,
+   "olagan_degisim": 0.239,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/eksi-gunduz-60fps.webm",
+   "boyut": 3722568,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.126,
+   "olagan_degisim": 0.07,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/eksi-gunduz-30fps.webm",
+   "boyut": 2693846,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.19,
+   "olagan_degisim": 0.124,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/2002-60fps.webm",
+   "boyut": 6897219,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.261,
+   "olagan_degisim": 0.155,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/2002-30fps.webm",
+   "boyut": 5071058,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.408,
+   "olagan_degisim": 0.285,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/matrix-60fps.webm",
+   "boyut": 13191312,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.524,
+   "olagan_degisim": 0.321,
+   "sorunlar": []
+  },
+  {
+   "dosya": "linux/dizustu/2880x1800/matrix-30fps.webm",
+   "boyut": 9535461,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.761,
+   "olagan_degisim": 0.608,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/eksi-gece-60fps.webm",
+   "boyut": 4580596,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.203,
+   "olagan_degisim": 0.126,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/eksi-gece-30fps.webm",
+   "boyut": 3309696,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.295,
+   "olagan_degisim": 0.239,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/eksi-gunduz-60fps.webm",
+   "boyut": 3722568,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.126,
+   "olagan_degisim": 0.07,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/eksi-gunduz-30fps.webm",
+   "boyut": 2693846,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.19,
+   "olagan_degisim": 0.124,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/2002-60fps.webm",
+   "boyut": 6897219,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.261,
+   "olagan_degisim": 0.155,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/2002-30fps.webm",
+   "boyut": 5071058,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.408,
+   "olagan_degisim": 0.285,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/matrix-60fps.webm",
+   "boyut": 13191312,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.524,
+   "olagan_degisim": 0.321,
+   "sorunlar": []
+  },
+  {
+   "dosya": "chromeos/dizustu/googlebook-2880x1800/matrix-30fps.webm",
+   "boyut": 9535461,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.761,
+   "olagan_degisim": 0.608,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/eksi-gece-60fps.mp4",
+   "boyut": 4853672,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.089,
+   "olagan_degisim": 0.031,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/eksi-gece-30fps.mp4",
+   "boyut": 4119272,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.126,
+   "olagan_degisim": 0.073,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/eksi-gunduz-60fps.mp4",
+   "boyut": 4195600,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.039,
+   "olagan_degisim": 0.017,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/eksi-gunduz-30fps.mp4",
+   "boyut": 3666025,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.054,
+   "olagan_degisim": 0.034,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/2002-60fps.mp4",
+   "boyut": 6337537,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.228,
+   "olagan_degisim": 0.078,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/2002-30fps.mp4",
+   "boyut": 5407654,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.279,
+   "olagan_degisim": 0.131,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/matrix-60fps.mp4",
+   "boyut": 9086818,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.241,
+   "olagan_degisim": 0.264,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/akilli-telefon/iphone-18-pro-max-1320x2868/matrix-30fps.mp4",
+   "boyut": 7474179,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.49,
+   "olagan_degisim": 0.53,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/eksi-gece-60fps.mp4",
+   "boyut": 8239959,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.202,
+   "olagan_degisim": 0.127,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/eksi-gece-30fps.mp4",
+   "boyut": 6616956,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.322,
+   "olagan_degisim": 0.265,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/eksi-gunduz-60fps.mp4",
+   "boyut": 7018082,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.102,
+   "olagan_degisim": 0.057,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/eksi-gunduz-30fps.mp4",
+   "boyut": 5719017,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.162,
+   "olagan_degisim": 0.121,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/2002-60fps.mp4",
+   "boyut": 10116237,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.335,
+   "olagan_degisim": 0.127,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/2002-30fps.mp4",
+   "boyut": 8246316,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.452,
+   "olagan_degisim": 0.296,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/matrix-60fps.mp4",
+   "boyut": 16439569,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.471,
+   "olagan_degisim": 0.366,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-ic-2670x1878/matrix-30fps.mp4",
+   "boyut": 12683837,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.803,
+   "olagan_degisim": 0.677,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/eksi-gece-60fps.mp4",
+   "boyut": 4464064,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.117,
+   "olagan_degisim": 0.056,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/eksi-gece-30fps.mp4",
+   "boyut": 3770195,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.157,
+   "olagan_degisim": 0.105,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/eksi-gunduz-60fps.mp4",
+   "boyut": 3787386,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.044,
+   "olagan_degisim": 0.021,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/eksi-gunduz-30fps.mp4",
+   "boyut": 3356528,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.063,
+   "olagan_degisim": 0.042,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/2002-60fps.mp4",
+   "boyut": 5576630,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.262,
+   "olagan_degisim": 0.076,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/2002-30fps.mp4",
+   "boyut": 4758203,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.311,
+   "olagan_degisim": 0.153,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/matrix-60fps.mp4",
+   "boyut": 8570996,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.252,
+   "olagan_degisim": 0.244,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ios/katlanabilir/iphone-duo-dis-1398x2034/matrix-30fps.mp4",
+   "boyut": 7008797,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.486,
+   "olagan_degisim": 0.425,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/eksi-gece-60fps.mp4",
+   "boyut": 751255,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.166,
+   "olagan_degisim": 0.071,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/eksi-gece-30fps.mp4",
+   "boyut": 583962,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.271,
+   "olagan_degisim": 0.218,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/eksi-gunduz-60fps.mp4",
+   "boyut": 652040,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.059,
+   "olagan_degisim": 0.046,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/eksi-gunduz-30fps.mp4",
+   "boyut": 516590,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.095,
+   "olagan_degisim": 0.06,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/2002-60fps.mp4",
+   "boyut": 855411,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.265,
+   "olagan_degisim": 0.079,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/2002-30fps.mp4",
+   "boyut": 682616,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.344,
+   "olagan_degisim": 0.201,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/matrix-60fps.mp4",
+   "boyut": 1262944,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.455,
+   "olagan_degisim": 0.584,
+   "sorunlar": []
+  },
+  {
+   "dosya": "watchos/akilli-saat/apple-watch-series-12-416x496/matrix-30fps.mp4",
+   "boyut": 976262,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 1.066,
+   "olagan_degisim": 1.303,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/eksi-gece-60fps.mp4",
+   "boyut": 9494109,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.212,
+   "olagan_degisim": 0.16,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/eksi-gece-30fps.mp4",
+   "boyut": 7456480,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.323,
+   "olagan_degisim": 0.284,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/eksi-gunduz-60fps.mp4",
+   "boyut": 7795854,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.101,
+   "olagan_degisim": 0.07,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/eksi-gunduz-30fps.mp4",
+   "boyut": 6359197,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.168,
+   "olagan_degisim": 0.137,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/2002-60fps.mp4",
+   "boyut": 11798828,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.368,
+   "olagan_degisim": 0.202,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/2002-30fps.mp4",
+   "boyut": 9477219,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.503,
+   "olagan_degisim": 0.327,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/matrix-60fps.mp4",
+   "boyut": 18161634,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.397,
+   "olagan_degisim": 0.357,
+   "sorunlar": []
+  },
+  {
+   "dosya": "ipados/tablet/ipad-pro-13-2752x2064/matrix-30fps.mp4",
+   "boyut": 14061037,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.649,
+   "olagan_degisim": 0.612,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/eksi-gece-60fps.mp4",
+   "boyut": 5462522,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.096,
+   "olagan_degisim": 0.04,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/eksi-gece-30fps.mp4",
+   "boyut": 4643183,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.133,
+   "olagan_degisim": 0.091,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/eksi-gunduz-60fps.mp4",
+   "boyut": 4769913,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.045,
+   "olagan_degisim": 0.022,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/eksi-gunduz-30fps.mp4",
+   "boyut": 4112848,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.063,
+   "olagan_degisim": 0.038,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/2002-60fps.mp4",
+   "boyut": 7168933,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.231,
+   "olagan_degisim": 0.073,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/2002-30fps.mp4",
+   "boyut": 5991944,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.297,
+   "olagan_degisim": 0.138,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/matrix-60fps.mp4",
+   "boyut": 10118171,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.299,
+   "olagan_degisim": 0.294,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-telefon/galaxy-s26-ultra-1440x3120/matrix-30fps.mp4",
+   "boyut": 8241432,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.524,
+   "olagan_degisim": 0.481,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/eksi-gece-60fps.mp4",
+   "boyut": 7282269,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.194,
+   "olagan_degisim": 0.097,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/eksi-gece-30fps.mp4",
+   "boyut": 5914561,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.297,
+   "olagan_degisim": 0.243,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/eksi-gunduz-60fps.mp4",
+   "boyut": 6304927,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.093,
+   "olagan_degisim": 0.05,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/eksi-gunduz-30fps.mp4",
+   "boyut": 5151215,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.143,
+   "olagan_degisim": 0.1,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/2002-60fps.mp4",
+   "boyut": 8993516,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.442,
+   "olagan_degisim": 0.219,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/2002-30fps.mp4",
+   "boyut": 7427146,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.596,
+   "olagan_degisim": 0.405,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/matrix-60fps.mp4",
+   "boyut": 15167363,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.368,
+   "olagan_degisim": 0.353,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ic-2448x1848/matrix-30fps.mp4",
+   "boyut": 11988944,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.668,
+   "olagan_degisim": 0.648,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/eksi-gece-60fps.mp4",
+   "boyut": 3984029,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.134,
+   "olagan_degisim": 0.057,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/eksi-gece-30fps.mp4",
+   "boyut": 3363734,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.183,
+   "olagan_degisim": 0.125,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/eksi-gunduz-60fps.mp4",
+   "boyut": 3398767,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.059,
+   "olagan_degisim": 0.024,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/eksi-gunduz-30fps.mp4",
+   "boyut": 2961522,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.082,
+   "olagan_degisim": 0.051,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/2002-60fps.mp4",
+   "boyut": 4944691,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.243,
+   "olagan_degisim": 0.05,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/2002-30fps.mp4",
+   "boyut": 4201549,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.291,
+   "olagan_degisim": 0.112,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/matrix-60fps.mp4",
+   "boyut": 7556353,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.334,
+   "olagan_degisim": 0.328,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-dis-1248x1972/matrix-30fps.mp4",
+   "boyut": 6283818,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.642,
+   "olagan_degisim": 0.639,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/eksi-gece-60fps.mp4",
+   "boyut": 8139418,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.162,
+   "olagan_degisim": 0.114,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/eksi-gece-30fps.mp4",
+   "boyut": 6626582,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.242,
+   "olagan_degisim": 0.216,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/eksi-gunduz-60fps.mp4",
+   "boyut": 7050283,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.08,
+   "olagan_degisim": 0.053,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/eksi-gunduz-30fps.mp4",
+   "boyut": 5803271,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.132,
+   "olagan_degisim": 0.115,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/2002-60fps.mp4",
+   "boyut": 10436675,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.305,
+   "olagan_degisim": 0.124,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/2002-30fps.mp4",
+   "boyut": 8550445,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.414,
+   "olagan_degisim": 0.243,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/matrix-60fps.mp4",
+   "boyut": 16228165,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.371,
+   "olagan_degisim": 0.323,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-fold8-ultra-ic-2256x2504/matrix-30fps.mp4",
+   "boyut": 12487732,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.635,
+   "olagan_degisim": 0.646,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/eksi-gece-60fps.mp4",
+   "boyut": 4009604,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.133,
+   "olagan_degisim": 0.073,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/eksi-gece-30fps.mp4",
+   "boyut": 3426402,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.186,
+   "olagan_degisim": 0.134,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/eksi-gunduz-60fps.mp4",
+   "boyut": 3442845,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.053,
+   "olagan_degisim": 0.028,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/eksi-gunduz-30fps.mp4",
+   "boyut": 2990564,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.075,
+   "olagan_degisim": 0.053,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/2002-60fps.mp4",
+   "boyut": 5036844,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.295,
+   "olagan_degisim": 0.089,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/2002-30fps.mp4",
+   "boyut": 4288765,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.376,
+   "olagan_degisim": 0.182,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/matrix-60fps.mp4",
+   "boyut": 7724315,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.257,
+   "olagan_degisim": 0.192,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/katlanabilir/galaxy-z-flip8-1080x2520/matrix-30fps.mp4",
+   "boyut": 6345222,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.456,
+   "olagan_degisim": 0.415,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/eksi-gece-60fps.mp4",
+   "boyut": 8541727,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.189,
+   "olagan_degisim": 0.138,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/eksi-gece-30fps.mp4",
+   "boyut": 6861516,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.29,
+   "olagan_degisim": 0.259,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/eksi-gunduz-60fps.mp4",
+   "boyut": 7136773,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.099,
+   "olagan_degisim": 0.067,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/eksi-gunduz-30fps.mp4",
+   "boyut": 5870152,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.161,
+   "olagan_degisim": 0.134,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/2002-60fps.mp4",
+   "boyut": 10633210,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.3,
+   "olagan_degisim": 0.146,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/2002-30fps.mp4",
+   "boyut": 8646339,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.415,
+   "olagan_degisim": 0.275,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/matrix-60fps.mp4",
+   "boyut": 18400963,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.377,
+   "olagan_degisim": 0.335,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/tablet/galaxy-tab-s12-ultra-2960x1848/matrix-30fps.mp4",
+   "boyut": 14020747,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.641,
+   "olagan_degisim": 0.593,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/eksi-gece-60fps.mp4",
+   "boyut": 823265,
+   "gorunum": "eksi-gece",
+   "fps": 60,
+   "dikis": 0.175,
+   "olagan_degisim": 0.1,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/eksi-gece-30fps.mp4",
+   "boyut": 652428,
+   "gorunum": "eksi-gece",
+   "fps": 30,
+   "dikis": 0.244,
+   "olagan_degisim": 0.183,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/eksi-gunduz-60fps.mp4",
+   "boyut": 723567,
+   "gorunum": "eksi-gunduz",
+   "fps": 60,
+   "dikis": 0.078,
+   "olagan_degisim": 0.054,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/eksi-gunduz-30fps.mp4",
+   "boyut": 566899,
+   "gorunum": "eksi-gunduz",
+   "fps": 30,
+   "dikis": 0.095,
+   "olagan_degisim": 0.08,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/2002-60fps.mp4",
+   "boyut": 906387,
+   "gorunum": "2002",
+   "fps": 60,
+   "dikis": 0.257,
+   "olagan_degisim": 0.096,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/2002-30fps.mp4",
+   "boyut": 737436,
+   "gorunum": "2002",
+   "fps": 30,
+   "dikis": 0.328,
+   "olagan_degisim": 0.179,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/matrix-60fps.mp4",
+   "boyut": 1383649,
+   "gorunum": "matrix",
+   "fps": 60,
+   "dikis": 0.462,
+   "olagan_degisim": 0.414,
+   "sorunlar": []
+  },
+  {
+   "dosya": "android/akilli-saat/galaxy-watch9-480x480/matrix-30fps.mp4",
+   "boyut": 1085659,
+   "gorunum": "matrix",
+   "fps": 30,
+   "dikis": 0.895,
+   "olagan_degisim": 0.924,
+   "sorunlar": []
+  }
+ ],
+ "goruntu": {
+  "416x496 eksi-gece": {
+   "parlama": 2,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 3.44,
+   "parlak_alan": 0.037,
+   "duragan": 66.5,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "416x496 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 64.77,
+   "parlak_alan": 0.0,
+   "duragan": 57.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "416x496 2002": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 4.9,
+   "parlak_alan": 0.041,
+   "duragan": 63.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "416x496 matrix": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 2.83,
+   "parlak_alan": 0.063,
+   "duragan": 55.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "480x480 eksi-gece": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 3.67,
+   "parlak_alan": 0.061,
+   "duragan": 66.3,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "480x480 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 64.82,
+   "parlak_alan": 0.0,
+   "duragan": 57.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "480x480 2002": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 4.81,
+   "parlak_alan": 0.044,
+   "duragan": 65.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "480x480 matrix": {
+   "parlama": 5,
+   "parlama_alani": 0.02,
+   "ortalama_parlaklik": 3.01,
+   "parlak_alan": 0.044,
+   "duragan": 57.3,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1280x720 eksi-gece": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 1.05,
+   "parlak_alan": 0.0,
+   "duragan": 85.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1280x720 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 74.74,
+   "parlak_alan": 0.0,
+   "duragan": 81.3,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1280x720 2002": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 1.0,
+   "parlak_alan": 0.0,
+   "duragan": 85.3,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1280x720 matrix": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 0.53,
+   "parlak_alan": 0.0,
+   "duragan": 72.8,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1920x1080 eksi-gece": {
+   "parlama": 6,
+   "parlama_alani": 0.8,
+   "ortalama_parlaklik": 0.94,
+   "parlak_alan": 0.0,
+   "duragan": 82.1,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1920x1080 eksi-gunduz": {
+   "parlama": 5,
+   "parlama_alani": 0.23,
+   "ortalama_parlaklik": 75.52,
+   "parlak_alan": 0.0,
+   "duragan": 76.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1920x1080 2002": {
+   "parlama": 5,
+   "parlama_alani": 0.8,
+   "ortalama_parlaklik": 0.83,
+   "parlak_alan": 0.0,
+   "duragan": 81.8,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1920x1080 matrix": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 0.42,
+   "parlak_alan": 0.0,
+   "duragan": 72.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x1920 eksi-gece": {
+   "parlama": 4,
+   "parlama_alani": 0.06,
+   "ortalama_parlaklik": 0.95,
+   "parlak_alan": 0.0,
+   "duragan": 78.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x1920 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.03,
+   "ortalama_parlaklik": 75.35,
+   "parlak_alan": 0.0,
+   "duragan": 71.8,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x1920 2002": {
+   "parlama": 4,
+   "parlama_alani": 0.06,
+   "ortalama_parlaklik": 0.84,
+   "parlak_alan": 0.0,
+   "duragan": 78.6,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x1920 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.03,
+   "ortalama_parlaklik": 0.43,
+   "parlak_alan": 0.0,
+   "duragan": 69.6,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1248x1972 eksi-gece": {
+   "parlama": 5,
+   "parlama_alani": 0.22,
+   "ortalama_parlaklik": 2.39,
+   "parlak_alan": 0.004,
+   "duragan": 81.1,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1248x1972 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 67.8,
+   "parlak_alan": 0.0,
+   "duragan": 77.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1248x1972 2002": {
+   "parlama": 5,
+   "parlama_alani": 0.22,
+   "ortalama_parlaklik": 3.19,
+   "parlak_alan": 0.009,
+   "duragan": 80.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1248x1972 matrix": {
+   "parlama": 5,
+   "parlama_alani": 0.25,
+   "ortalama_parlaklik": 1.58,
+   "parlak_alan": 0.005,
+   "duragan": 69.6,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x2520 eksi-gece": {
+   "parlama": 4,
+   "parlama_alani": 0.07,
+   "ortalama_parlaklik": 1.94,
+   "parlak_alan": 0.0,
+   "duragan": 83.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x2520 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 69.91,
+   "parlak_alan": 0.0,
+   "duragan": 80.3,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x2520 2002": {
+   "parlama": 4,
+   "parlama_alani": 0.07,
+   "ortalama_parlaklik": 2.45,
+   "parlak_alan": 0.003,
+   "duragan": 83.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1080x2520 matrix": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 1.18,
+   "parlak_alan": 0.001,
+   "duragan": 72.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1398x2034 eksi-gece": {
+   "parlama": 5,
+   "parlama_alani": 0.23,
+   "ortalama_parlaklik": 2.38,
+   "parlak_alan": 0.004,
+   "duragan": 80.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1398x2034 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.05,
+   "ortalama_parlaklik": 67.85,
+   "parlak_alan": 0.0,
+   "duragan": 77.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1398x2034 2002": {
+   "parlama": 5,
+   "parlama_alani": 0.23,
+   "ortalama_parlaklik": 3.19,
+   "parlak_alan": 0.01,
+   "duragan": 79.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1398x2034 matrix": {
+   "parlama": 5,
+   "parlama_alani": 0.26,
+   "ortalama_parlaklik": 1.59,
+   "parlak_alan": 0.005,
+   "duragan": 69.5,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1320x2868 eksi-gece": {
+   "parlama": 4,
+   "parlama_alani": 0.14,
+   "ortalama_parlaklik": 1.9,
+   "parlak_alan": 0.0,
+   "duragan": 83.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1320x2868 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 70.08,
+   "parlak_alan": 0.0,
+   "duragan": 79.6,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1320x2868 2002": {
+   "parlama": 4,
+   "parlama_alani": 0.04,
+   "ortalama_parlaklik": 2.39,
+   "parlak_alan": 0.003,
+   "duragan": 81.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1320x2868 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.07,
+   "ortalama_parlaklik": 1.16,
+   "parlak_alan": 0.001,
+   "duragan": 72.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1440x3120 eksi-gece": {
+   "parlama": 4,
+   "parlama_alani": 0.07,
+   "ortalama_parlaklik": 1.92,
+   "parlak_alan": 0.001,
+   "duragan": 83.1,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1440x3120 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 69.95,
+   "parlak_alan": 0.0,
+   "duragan": 78.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1440x3120 2002": {
+   "parlama": 4,
+   "parlama_alani": 0.07,
+   "ortalama_parlaklik": 2.43,
+   "parlak_alan": 0.003,
+   "duragan": 81.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "1440x3120 matrix": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 1.17,
+   "parlak_alan": 0.001,
+   "duragan": 72.1,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2448x1848 eksi-gece": {
+   "parlama": 6,
+   "parlama_alani": 3.19,
+   "ortalama_parlaklik": 1.53,
+   "parlak_alan": 0.0,
+   "duragan": 82.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2448x1848 eksi-gunduz": {
+   "parlama": 5,
+   "parlama_alani": 0.9,
+   "ortalama_parlaklik": 72.05,
+   "parlak_alan": 0.0,
+   "duragan": 78.8,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2448x1848 2002": {
+   "parlama": 7,
+   "parlama_alani": 3.96,
+   "ortalama_parlaklik": 1.74,
+   "parlak_alan": 0.002,
+   "duragan": 82.5,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2448x1848 matrix": {
+   "parlama": 5,
+   "parlama_alani": 0.06,
+   "ortalama_parlaklik": 0.85,
+   "parlak_alan": 0.0,
+   "duragan": 70.1,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3440x1440 eksi-gece": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 0.77,
+   "parlak_alan": 0.0,
+   "duragan": 85.5,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3440x1440 eksi-gunduz": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 76.6,
+   "parlak_alan": 0.0,
+   "duragan": 80.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3440x1440 2002": {
+   "parlama": 2,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 0.57,
+   "parlak_alan": 0.0,
+   "duragan": 85.5,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3440x1440 matrix": {
+   "parlama": 2,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 0.31,
+   "parlak_alan": 0.0,
+   "duragan": 80.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2670x1878 eksi-gece": {
+   "parlama": 6,
+   "parlama_alani": 2.63,
+   "ortalama_parlaklik": 1.55,
+   "parlak_alan": 0.0,
+   "duragan": 80.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2670x1878 eksi-gunduz": {
+   "parlama": 5,
+   "parlama_alani": 0.49,
+   "ortalama_parlaklik": 71.91,
+   "parlak_alan": 0.0,
+   "duragan": 75.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2670x1878 2002": {
+   "parlama": 6,
+   "parlama_alani": 2.63,
+   "ortalama_parlaklik": 1.82,
+   "parlak_alan": 0.003,
+   "duragan": 79.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2670x1878 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.07,
+   "ortalama_parlaklik": 0.88,
+   "parlak_alan": 0.0,
+   "duragan": 69.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2880x1800 eksi-gece": {
+   "parlama": 6,
+   "parlama_alani": 1.15,
+   "ortalama_parlaklik": 1.09,
+   "parlak_alan": 0.0,
+   "duragan": 78.8,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2880x1800 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.12,
+   "ortalama_parlaklik": 74.55,
+   "parlak_alan": 0.0,
+   "duragan": 72.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2880x1800 2002": {
+   "parlama": 6,
+   "parlama_alani": 1.25,
+   "ortalama_parlaklik": 1.05,
+   "parlak_alan": 0.001,
+   "duragan": 79.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2880x1800 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.03,
+   "ortalama_parlaklik": 0.54,
+   "parlak_alan": 0.0,
+   "duragan": 68.6,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2960x1848 eksi-gece": {
+   "parlama": 7,
+   "parlama_alani": 1.32,
+   "ortalama_parlaklik": 1.01,
+   "parlak_alan": 0.0,
+   "duragan": 80.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2960x1848 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.22,
+   "ortalama_parlaklik": 75.04,
+   "parlak_alan": 0.0,
+   "duragan": 74.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2960x1848 2002": {
+   "parlama": 6,
+   "parlama_alani": 1.43,
+   "ortalama_parlaklik": 0.93,
+   "parlak_alan": 0.0,
+   "duragan": 80.8,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2960x1848 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.15,
+   "ortalama_parlaklik": 0.47,
+   "parlak_alan": 0.0,
+   "duragan": 72.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2256x2504 eksi-gece": {
+   "parlama": 6,
+   "parlama_alani": 2.33,
+   "ortalama_parlaklik": 1.34,
+   "parlak_alan": 0.0,
+   "duragan": 82.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2256x2504 eksi-gunduz": {
+   "parlama": 5,
+   "parlama_alani": 0.85,
+   "ortalama_parlaklik": 73.04,
+   "parlak_alan": 0.0,
+   "duragan": 77.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2256x2504 2002": {
+   "parlama": 6,
+   "parlama_alani": 2.1,
+   "ortalama_parlaklik": 1.49,
+   "parlak_alan": 0.002,
+   "duragan": 80.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2256x2504 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.02,
+   "ortalama_parlaklik": 0.7,
+   "parlak_alan": 0.0,
+   "duragan": 70.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2752x2064 eksi-gece": {
+   "parlama": 6,
+   "parlama_alani": 1.5,
+   "ortalama_parlaklik": 1.03,
+   "parlak_alan": 0.0,
+   "duragan": 78.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2752x2064 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.21,
+   "ortalama_parlaklik": 75.0,
+   "parlak_alan": 0.0,
+   "duragan": 70.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2752x2064 2002": {
+   "parlama": 6,
+   "parlama_alani": 1.52,
+   "ortalama_parlaklik": 0.96,
+   "parlak_alan": 0.0,
+   "duragan": 78.3,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2752x2064 matrix": {
+   "parlama": 5,
+   "parlama_alani": 0.06,
+   "ortalama_parlaklik": 0.49,
+   "parlak_alan": 0.0,
+   "duragan": 71.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3024x1986 eksi-gece": {
+   "parlama": 6,
+   "parlama_alani": 0.91,
+   "ortalama_parlaklik": 1.01,
+   "parlak_alan": 0.0,
+   "duragan": 80.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3024x1986 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.1,
+   "ortalama_parlaklik": 75.01,
+   "parlak_alan": 0.0,
+   "duragan": 74.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3024x1986 2002": {
+   "parlama": 6,
+   "parlama_alani": 1.11,
+   "ortalama_parlaklik": 0.95,
+   "parlak_alan": 0.0,
+   "duragan": 80.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3024x1986 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.05,
+   "ortalama_parlaklik": 0.48,
+   "parlak_alan": 0.0,
+   "duragan": 70.1,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3840x2160 eksi-gece": {
+   "parlama": 7,
+   "parlama_alani": 0.77,
+   "ortalama_parlaklik": 0.93,
+   "parlak_alan": 0.0,
+   "duragan": 82.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3840x2160 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.2,
+   "ortalama_parlaklik": 75.5,
+   "parlak_alan": 0.0,
+   "duragan": 76.5,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3840x2160 2002": {
+   "parlama": 5,
+   "parlama_alani": 0.85,
+   "ortalama_parlaklik": 0.82,
+   "parlak_alan": 0.0,
+   "duragan": 82.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "3840x2160 matrix": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 0.42,
+   "parlak_alan": 0.0,
+   "duragan": 72.6,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2160x3840 eksi-gece": {
+   "parlama": 5,
+   "parlama_alani": 0.81,
+   "ortalama_parlaklik": 0.97,
+   "parlak_alan": 0.0,
+   "duragan": 78.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2160x3840 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.06,
+   "ortalama_parlaklik": 75.29,
+   "parlak_alan": 0.0,
+   "duragan": 71.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2160x3840 2002": {
+   "parlama": 5,
+   "parlama_alani": 0.89,
+   "ortalama_parlaklik": 0.86,
+   "parlak_alan": 0.0,
+   "duragan": 78.5,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "2160x3840 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.06,
+   "ortalama_parlaklik": 0.43,
+   "parlak_alan": 0.0,
+   "duragan": 70.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "5120x2880 eksi-gece": {
+   "parlama": 4,
+   "parlama_alani": 0.45,
+   "ortalama_parlaklik": 0.81,
+   "parlak_alan": 0.0,
+   "duragan": 81.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "5120x2880 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.06,
+   "ortalama_parlaklik": 76.39,
+   "parlak_alan": 0.0,
+   "duragan": 76.3,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "5120x2880 2002": {
+   "parlama": 5,
+   "parlama_alani": 0.4,
+   "ortalama_parlaklik": 0.62,
+   "parlak_alan": 0.0,
+   "duragan": 82.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "5120x2880 matrix": {
+   "parlama": 4,
+   "parlama_alani": 0.03,
+   "ortalama_parlaklik": 0.35,
+   "parlak_alan": 0.0,
+   "duragan": 73.0,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "7680x4320 eksi-gece": {
+   "parlama": 7,
+   "parlama_alani": 0.82,
+   "ortalama_parlaklik": 0.93,
+   "parlak_alan": 0.0,
+   "duragan": 82.2,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "7680x4320 eksi-gunduz": {
+   "parlama": 4,
+   "parlama_alani": 0.26,
+   "ortalama_parlaklik": 75.49,
+   "parlak_alan": 0.0,
+   "duragan": 76.4,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "7680x4320 2002": {
+   "parlama": 5,
+   "parlama_alani": 0.82,
+   "ortalama_parlaklik": 0.83,
+   "parlak_alan": 0.0,
+   "duragan": 81.9,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  },
+  "7680x4320 matrix": {
+   "parlama": 3,
+   "parlama_alani": 0.0,
+   "ortalama_parlaklik": 0.42,
+   "parlak_alan": 0.0,
+   "duragan": 72.7,
+   "kamera_kaymasi": 0,
+   "sorunlar": []
+  }
+ },
+ "renk_korlugu": {
+  "eksi-gece": {
+   "normal": {
+    "yazı / zemin": [
+     7.4,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     19.1,
+     4.5
+    ],
+    "düğüm / zemin": [
+     8.8,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.7,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.3,
+     2.0
+    ],
+    "ışık / çizgi": [
+     12.6,
+     3.0
+    ]
+   },
+   "protanopi": {
+    "yazı / zemin": [
+     7.4,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     19.1,
+     4.5
+    ],
+    "düğüm / zemin": [
+     9.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.9,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.3,
+     2.0
+    ],
+    "ışık / çizgi": [
+     12.4,
+     3.0
+    ]
+   },
+   "döteranopi": {
+    "yazı / zemin": [
+     7.4,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     19.2,
+     4.5
+    ],
+    "düğüm / zemin": [
+     8.6,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.5,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.2,
+     2.0
+    ],
+    "ışık / çizgi": [
+     12.6,
+     3.0
+    ]
+   },
+   "tritanopi": {
+    "yazı / zemin": [
+     7.3,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     19.1,
+     4.5
+    ],
+    "düğüm / zemin": [
+     8.7,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.6,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.2,
+     2.0
+    ],
+    "ışık / çizgi": [
+     12.6,
+     3.0
+    ]
+   },
+   "tam renk körlüğü": {
+    "yazı / zemin": [
+     7.4,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     19.1,
+     4.5
+    ],
+    "düğüm / zemin": [
+     8.8,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.7,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.3,
+     2.0
+    ],
+    "ışık / çizgi": [
+     12.6,
+     3.0
+    ]
+   }
+  },
+  "eksi-gunduz": {
+   "normal": {
+    "yazı / zemin": [
+     5.8,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     14.8,
+     4.5
+    ],
+    "düğüm / zemin": [
+     3.5,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     3.4,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     2.6,
+     2.0
+    ],
+    "ışık / çizgi": [
+     6.2,
+     3.0
+    ]
+   },
+   "protanopi": {
+    "yazı / zemin": [
+     5.8,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     14.7,
+     4.5
+    ],
+    "düğüm / zemin": [
+     3.3,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     3.3,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     2.5,
+     2.0
+    ],
+    "ışık / çizgi": [
+     6.0,
+     3.0
+    ]
+   },
+   "döteranopi": {
+    "yazı / zemin": [
+     5.8,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     14.8,
+     4.5
+    ],
+    "düğüm / zemin": [
+     3.6,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     3.5,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     2.6,
+     2.0
+    ],
+    "ışık / çizgi": [
+     6.3,
+     3.0
+    ]
+   },
+   "tritanopi": {
+    "yazı / zemin": [
+     5.8,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     14.8,
+     4.5
+    ],
+    "düğüm / zemin": [
+     3.5,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     3.5,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     2.6,
+     2.0
+    ],
+    "ışık / çizgi": [
+     6.2,
+     3.0
+    ]
+   },
+   "tam renk körlüğü": {
+    "yazı / zemin": [
+     5.8,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     14.8,
+     4.5
+    ],
+    "düğüm / zemin": [
+     3.5,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     3.4,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     2.6,
+     2.0
+    ],
+    "ışık / çizgi": [
+     6.2,
+     3.0
+    ]
+   }
+  },
+  "2002": {
+   "normal": {
+    "yazı / zemin": [
+     7.4,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     18.5,
+     4.5
+    ],
+    "düğüm / zemin": [
+     17.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     13.7,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.9,
+     2.0
+    ],
+    "ışık / çizgi": [
+     9.1,
+     3.0
+    ]
+   },
+   "protanopi": {
+    "yazı / zemin": [
+     7.1,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     17.4,
+     4.5
+    ],
+    "düğüm / zemin": [
+     17.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     14.9,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     6.1,
+     2.0
+    ],
+    "ışık / çizgi": [
+     8.6,
+     3.0
+    ]
+   },
+   "döteranopi": {
+    "yazı / zemin": [
+     7.6,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     18.3,
+     4.5
+    ],
+    "düğüm / zemin": [
+     17.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     12.9,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.8,
+     2.0
+    ],
+    "ışık / çizgi": [
+     9.4,
+     3.0
+    ]
+   },
+   "tritanopi": {
+    "yazı / zemin": [
+     7.3,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     17.5,
+     4.5
+    ],
+    "düğüm / zemin": [
+     17.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     13.6,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.9,
+     2.0
+    ],
+    "ışık / çizgi": [
+     9.1,
+     3.0
+    ]
+   },
+   "tam renk körlüğü": {
+    "yazı / zemin": [
+     7.4,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     18.5,
+     4.5
+    ],
+    "düğüm / zemin": [
+     17.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     13.7,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.9,
+     2.0
+    ],
+    "ışık / çizgi": [
+     9.1,
+     3.0
+    ]
+   }
+  },
+  "matrix": {
+   "normal": {
+    "yazı / zemin": [
+     7.6,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     20.1,
+     4.5
+    ],
+    "düğüm / zemin": [
+     11.2,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.4,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.7,
+     2.0
+    ],
+    "ışık / çizgi": [
+     15.6,
+     3.0
+    ]
+   },
+   "protanopi": {
+    "yazı / zemin": [
+     7.9,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     20.3,
+     4.5
+    ],
+    "düğüm / zemin": [
+     12.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     8.0,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     6.0,
+     2.0
+    ],
+    "ışık / çizgi": [
+     15.4,
+     3.0
+    ]
+   },
+   "döteranopi": {
+    "yazı / zemin": [
+     7.3,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     19.9,
+     4.5
+    ],
+    "düğüm / zemin": [
+     10.5,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.0,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.5,
+     2.0
+    ],
+    "ışık / çizgi": [
+     15.7,
+     3.0
+    ]
+   },
+   "tritanopi": {
+    "yazı / zemin": [
+     7.5,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     20.0,
+     4.5
+    ],
+    "düğüm / zemin": [
+     11.1,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.4,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.6,
+     2.0
+    ],
+    "ışık / çizgi": [
+     15.6,
+     3.0
+    ]
+   },
+   "tam renk körlüğü": {
+    "yazı / zemin": [
+     7.6,
+     4.5
+    ],
+    "yanan yazı / zemin": [
+     20.1,
+     4.5
+    ],
+    "düğüm / zemin": [
+     11.2,
+     3.0
+    ],
+    "yanan çizgi / zemin": [
+     7.4,
+     3.0
+    ],
+    "yanan çizgi / çizgi": [
+     5.7,
+     2.0
+    ],
+    "ışık / çizgi": [
+     15.6,
+     3.0
+    ]
+   }
+  }
+ },
+ "kod_cozme_ms": {
+  "windows/masaustu/full-hd-1920x1080 eksi-gece": {
+   "60": 2.78,
+   "30": 3.92
+  },
+  "windows/masaustu/full-hd-1920x1080 eksi-gunduz": {
+   "60": 2.83,
+   "30": 3.19
+  },
+  "windows/masaustu/full-hd-1920x1080 2002": {
+   "60": 2.93,
+   "30": 3.64
+  },
+  "windows/masaustu/full-hd-1920x1080 matrix": {
+   "60": 3.83,
+   "30": 5.11
+  },
+  "linux/masaustu/full-hd-1920x1080 eksi-gece": {
+   "60": 2.67,
+   "30": 2.94
+  },
+  "linux/masaustu/full-hd-1920x1080 eksi-gunduz": {
+   "60": 2.47,
+   "30": 2.94
+  },
+  "linux/masaustu/full-hd-1920x1080 2002": {
+   "60": 2.97,
+   "30": 3.31
+  },
+  "linux/masaustu/full-hd-1920x1080 matrix": {
+   "60": 4.62,
+   "30": 5.19
+  },
+  "windows/masaustu/4k-uhd-3840x2160 eksi-gece": {
+   "60": 11.92,
+   "30": 13.33
+  },
+  "windows/masaustu/4k-uhd-3840x2160 eksi-gunduz": {
+   "60": 12.61,
+   "30": 13.28
+  },
+  "windows/masaustu/4k-uhd-3840x2160 2002": {
+   "60": 12.89,
+   "30": 14.14
+  },
+  "windows/masaustu/4k-uhd-3840x2160 matrix": {
+   "60": 12.1,
+   "30": 14.53
+  },
+  "linux/masaustu/4k-uhd-3840x2160 eksi-gece": {
+   "60": 12.0,
+   "30": 12.61
+  },
+  "linux/masaustu/4k-uhd-3840x2160 eksi-gunduz": {
+   "60": 12.03,
+   "30": 12.58
+  },
+  "linux/masaustu/4k-uhd-3840x2160 2002": {
+   "60": 13.43,
+   "30": 14.42
+  },
+  "linux/masaustu/4k-uhd-3840x2160 matrix": {
+   "60": 16.97,
+   "30": 19.19
+  },
+  "android/akilli-telefon/galaxy-s26-ultra-1440x3120 eksi-gece": {
+   "60": 6.24,
+   "30": 6.81
+  },
+  "android/akilli-telefon/galaxy-s26-ultra-1440x3120 eksi-gunduz": {
+   "60": 5.69,
+   "30": 7.86
+  },
+  "android/akilli-telefon/galaxy-s26-ultra-1440x3120 2002": {
+   "60": 6.5,
+   "30": 8.72
+  },
+  "android/akilli-telefon/galaxy-s26-ultra-1440x3120 matrix": {
+   "60": 6.69,
+   "30": 8.11
+  }
+ }
+}

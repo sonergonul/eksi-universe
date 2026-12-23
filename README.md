@@ -84,6 +84,7 @@ eksi-universe/
 │   ├── verify_8k.py              # çıkarılan veriyi 8K görselle piksel piksel karşılaştırır
 │   ├── requirements-dev.txt      # Python geliştirme bağımlılıkları
 │   └── tests/                    # extract.py testleri
+├── wallpapers/                   # animasyonlu duvar kağıtları ve ekran koruyucular
 ├── LICENSE                       # MIT (kod için)
 ├── NOTICE.md                     # veri, görsel, yazı tipi ve marka notları
 ├── package.json
@@ -153,6 +154,10 @@ eksi-universe/
 </table>
 
 Gerçek cihazda tarayıcı çubukları yüzünden küçük farklar olabilir.
+
+## Duvar kağıtları ve ekran koruyucular
+
+Ekşi, 2002 ve matrix görünümlerinin Windows, macOS, Linux, ChromeOS, iOS, iPadOS, watchOS ve Android için animasyonlu duvar kağıtları ve ekran koruyucuları [wallpapers](wallpapers/README.md) klasöründe. Kişisel kullanım içindir.
 
 ## Kurulum
 
