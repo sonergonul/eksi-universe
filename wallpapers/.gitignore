@@ -1,0 +1,14 @@
+# Videolar 1,8 GB; repoda değil, GitHub Releases'te dururlar. uretim/uret.py yeniden üretir.
+*.mp4
+*.webm
+.yarim-*
+
+# Galerinin küçük kopyaları; uretim/onizleme_uret.py yeniden üretir.
+onizleme/medya/
+
+# Derleme çıktıları
+uretim/derleme/
+__pycache__/
+ekran-koruyucu/macos/eksi-universe.saver/
+ekran-koruyucu/macos/dene
+ekran-koruyucu/*/onizleme.png

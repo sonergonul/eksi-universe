@@ -1,0 +1,44 @@
+{
+  "aciklama": "Üretilecek duvar kağıtlarının tek kaynağı. uretim/uret.py bu dosyayı okur.",
+  "dongu_saniye": 12,
+  "gorunumler": ["eksi-gece", "eksi-gunduz", "2002", "matrix"],
+  "fps": { "60": "akıcı", "30": "pil tasarrufu" },
+  "profiller": [
+    { "os": "windows", "tur": "masaustu", "klasor": "hd-1280x720", "ad": "HD monitör", "w": 1280, "h": 720, "dpr": 0.9, "cerceve": "monitor", "kodek": "h264" },
+    { "os": "windows", "tur": "masaustu", "klasor": "full-hd-1920x1080", "ad": "Full HD monitör", "w": 1920, "h": 1080, "dpr": 1.1, "cerceve": "monitor", "kodek": "h264" },
+    { "os": "windows", "tur": "masaustu", "klasor": "4k-uhd-3840x2160", "ad": "4K UHD monitör", "w": 3840, "h": 2160, "dpr": 2.2, "cerceve": "monitor", "kodek": "h264" },
+    { "os": "windows", "tur": "masaustu", "klasor": "8k-uhd-7680x4320", "ad": "8K UHD monitör", "w": 7680, "h": 4320, "dpr": 4.4, "cerceve": "monitor", "kodek": "av1" },
+    { "os": "windows", "tur": "masaustu", "klasor": "ultrawide-3440x1440", "ad": "Ultra geniş monitör (21:9)", "w": 3440, "h": 1440, "dpr": 1.4, "cerceve": "monitor", "kodek": "h264" },
+    { "os": "windows", "tur": "masaustu", "klasor": "dikey-full-hd-1080x1920", "ad": "Dikey Full HD monitör", "w": 1080, "h": 1920, "dpr": 1.1, "cerceve": "monitor", "kodek": "h264" },
+    { "os": "windows", "tur": "masaustu", "klasor": "dikey-4k-uhd-2160x3840", "ad": "Dikey 4K UHD monitör", "w": 2160, "h": 3840, "dpr": 2.2, "cerceve": "monitor", "kodek": "h264" },
+    { "os": "windows", "tur": "dizustu", "klasor": "2880x1800", "ad": "16:10 dizüstü", "w": 2880, "h": 1800, "dpr": 2.0, "cerceve": "dizustu", "kodek": "h264" },
+
+    { "os": "macos", "tur": "masaustu", "klasor": "studio-display-5120x2880", "ad": "Studio Display (5K)", "w": 5120, "h": 2880, "dpr": 2.4, "cerceve": "monitor", "kodek": "hevc" },
+    { "os": "macos", "tur": "dizustu", "klasor": "macbook-pro-14-3024x1986", "ad": "MacBook Pro 14\" (PROLED XDR)", "w": 3024, "h": 1986, "dpr": 2.0, "cerceve": "dizustu", "kodek": "h264" },
+
+    { "os": "linux", "tur": "masaustu", "klasor": "hd-1280x720", "ad": "HD monitör", "ayni": "windows/masaustu/hd-1280x720", "kodek": "av1" },
+    { "os": "linux", "tur": "masaustu", "klasor": "full-hd-1920x1080", "ad": "Full HD monitör", "ayni": "windows/masaustu/full-hd-1920x1080", "kodek": "av1" },
+    { "os": "linux", "tur": "masaustu", "klasor": "4k-uhd-3840x2160", "ad": "4K UHD monitör", "ayni": "windows/masaustu/4k-uhd-3840x2160", "kodek": "av1" },
+    { "os": "linux", "tur": "masaustu", "klasor": "8k-uhd-7680x4320", "ad": "8K UHD monitör", "ayni": "windows/masaustu/8k-uhd-7680x4320", "kodek": "av1" },
+    { "os": "linux", "tur": "masaustu", "klasor": "ultrawide-3440x1440", "ad": "Ultra geniş monitör (21:9)", "ayni": "windows/masaustu/ultrawide-3440x1440", "kodek": "av1" },
+    { "os": "linux", "tur": "masaustu", "klasor": "dikey-full-hd-1080x1920", "ad": "Dikey Full HD monitör", "ayni": "windows/masaustu/dikey-full-hd-1080x1920", "kodek": "av1" },
+    { "os": "linux", "tur": "masaustu", "klasor": "dikey-4k-uhd-2160x3840", "ad": "Dikey 4K UHD monitör", "ayni": "windows/masaustu/dikey-4k-uhd-2160x3840", "kodek": "av1" },
+    { "os": "linux", "tur": "dizustu", "klasor": "2880x1800", "ad": "16:10 dizüstü", "ayni": "windows/dizustu/2880x1800", "kodek": "av1" },
+
+    { "os": "chromeos", "tur": "dizustu", "klasor": "googlebook-2880x1800", "ad": "Googlebook / Chromebook Plus", "ayni": "windows/dizustu/2880x1800", "kodek": "av1" },
+
+    { "os": "ios", "tur": "akilli-telefon", "klasor": "iphone-18-pro-max-1320x2868", "ad": "iPhone 18 Pro Max", "w": 1320, "h": 2868, "dpr": 3.0, "cerceve": "telefon", "kodek": "h264" },
+    { "os": "ios", "tur": "katlanabilir", "klasor": "iphone-duo-ic-2670x1878", "ad": "iPhone Duo (iç ekran)", "w": 2670, "h": 1878, "dpr": 2.8, "cerceve": "katlanir-ic", "kodek": "h264" },
+    { "os": "ios", "tur": "katlanabilir", "klasor": "iphone-duo-dis-1398x2034", "ad": "iPhone Duo (dış ekran)", "w": 1398, "h": 2034, "dpr": 3.0, "cerceve": "telefon", "kodek": "h264" },
+    { "os": "watchos", "tur": "akilli-saat", "klasor": "apple-watch-series-12-416x496", "ad": "Apple Watch Series 12 (46 mm)", "w": 416, "h": 496, "dpr": 2.0, "cerceve": "saat", "kodek": "h264" },
+    { "os": "ipados", "tur": "tablet", "klasor": "ipad-pro-13-2752x2064", "ad": "iPad Pro 13\" (M5)", "w": 2752, "h": 2064, "dpr": 2.0, "cerceve": "tablet", "kodek": "h264" },
+
+    { "os": "android", "tur": "akilli-telefon", "klasor": "galaxy-s26-ultra-1440x3120", "ad": "Galaxy S26 Ultra", "w": 1440, "h": 3120, "dpr": 3.3, "cerceve": "telefon", "kodek": "h264" },
+    { "os": "android", "tur": "katlanabilir", "klasor": "galaxy-z-fold8-ic-2448x1848", "ad": "Galaxy Z Fold8 (iç ekran)", "w": 2448, "h": 1848, "dpr": 2.6, "cerceve": "katlanir-ic", "kodek": "h264" },
+    { "os": "android", "tur": "katlanabilir", "klasor": "galaxy-z-fold8-dis-1248x1972", "ad": "Galaxy Z Fold8 (dış ekran)", "w": 1248, "h": 1972, "dpr": 2.8, "cerceve": "telefon", "kodek": "h264" },
+    { "os": "android", "tur": "katlanabilir", "klasor": "galaxy-z-fold8-ultra-ic-2256x2504", "ad": "Galaxy Z Fold8 Ultra (iç ekran)", "w": 2256, "h": 2504, "dpr": 2.6, "cerceve": "katlanir-ic", "kodek": "h264" },
+    { "os": "android", "tur": "katlanabilir", "klasor": "galaxy-z-flip8-1080x2520", "ad": "Galaxy Z Flip8 (Fold8 Ultra dış ekranıyla aynı ölçü)", "w": 1080, "h": 2520, "dpr": 2.6, "cerceve": "telefon", "kodek": "h264" },
+    { "os": "android", "tur": "tablet", "klasor": "galaxy-tab-s12-ultra-2960x1848", "ad": "Galaxy Tab S12 Ultra", "w": 2960, "h": 1848, "dpr": 2.0, "cerceve": "tablet", "kodek": "h264" },
+    { "os": "android", "tur": "akilli-saat", "klasor": "galaxy-watch9-480x480", "ad": "Galaxy Watch9 (44 mm)", "w": 480, "h": 480, "dpr": 2.0, "cerceve": "saat-yuvarlak", "kodek": "h264" }
+  ]
+}

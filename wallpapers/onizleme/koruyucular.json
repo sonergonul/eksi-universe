@@ -1,0 +1,5 @@
+[
+ {"ad": "Windows (.scr)", "gorsel": "medya/koruyucu-windows.webp", "alt": "Windows ekran koruyucusu ve ayar penceresi", "metin": "Tek dosya, kurulum gerektirmez. Tuş, fare ya da dokunuşla kapanır. Tam ekran, küçük önizleme, ayar penceresi ve hareket azaltma Wine üzerinde denendi; birden çok monitörle ve gerçek Windows'ta henüz denenmedi."},
+ {"ad": "Linux", "gorsel": "medya/koruyucu-linux.webp", "alt": "Linux ekran koruyucusu 2002 görünümünde", "metin": "xscreensaver'a eklenir ya da kendi başına tam ekran açılır. Sanal bir X11 ekranında, Full HD'de saniyede 57–59 kareyle denendi."},
+ {"ad": "macOS (.saver)", "gorsel": "medya/koruyucu-macos.webp", "alt": "macOS ekran koruyucusunun kullandığı çizim, MacBook Pro 14 ölçüsünde", "metin": "Kaynak kodu hazır; paket, GitHub Actions'taki gerçek bir Mac'te derlenip denenir. Buradaki görüntü aynı çizim kodundan alındı, Mac'ten değil."}
+]

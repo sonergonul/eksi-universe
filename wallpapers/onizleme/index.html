@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekşi Universe duvar kağıtları</title>
+<meta name="claude:search" content="Ekşi Universe duvar kağıtlarının ve ekran koruyucularının cihaz önizlemeleri: 2002 bkz haritasının animasyonlu ekşi, 2002 ve matrix görünümleri monitör, dizüstü, telefon, katlanabilir, tablet ve akıllı saat çerçevelerinde oynar. Görünüm, işletim sistemi, hareket ve renk körlüğü benzetimi seçilebilir. Duvar kağıdı galerisi, wallpaper mockup.">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:SS3;src:url(source-sans-3.woff) format("woff");font-weight:200 900}
+:root{--bg:#0d100e;--ink:#dfe5d9;--dim:#99a393;--acc:#81c14b;--line:#2a302a;--panel:#151a16;--bar:rgba(20,25,21,.72);--ui:#fff;--font:SS3,"Source Sans 3",system-ui,sans-serif}
+body[data-look="eksi-gunduz"]{--bg:#e6eadf;--ink:#1d2419;--dim:#55604f;--acc:#3f7a22;--line:#c6cdbd;--panel:#f0f3ea;--bar:rgba(240,243,234,.78);--ui:#10190b}
+body[data-look="2002"]{--bg:#000;--ink:#dcdcdc;--dim:#a3a3a3;--acc:#e8d800;--line:#1f3a1f;--panel:#0a0f0a;--bar:rgba(12,16,12,.78);--font:Arial,"Liberation Sans",Helvetica,sans-serif}
+body[data-look="matrix"]{--bg:#000;--ink:#b6f2ca;--dim:#6fb98a;--acc:#46d67d;--line:#123d22;--panel:#04100a;--bar:rgba(4,20,11,.78);--font:ui-monospace,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--font);overflow-x:clip;transition:background .4s,color .4s}
+a{color:var(--acc)}button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(32px,5.2vw,52px);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:30px;line-height:1.1;margin:0}
+p{max-width:68ch;margin:0 0 12px}
+.dim{color:var(--dim)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-look="eksi-gece">
+
+<style>
+.top{padding-block:34px 8px}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);transition:background .4s}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:10px}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+.seg button,.os button{min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;border-radius:3px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.seg button[aria-pressed=true],.os button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+.sw{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;flex:none}
+.pick{display:flex;align-items:center;gap:8px;font-size:15px}
+.pick select{min-height:44px;font-size:16px;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:0 8px}
+.pick input{width:20px;height:20px;accent-color:var(--acc)}
+@media(max-width:700px){.bar{position:static}.seg button{padding:0 11px;font-size:15px}}
+</style>
+<header class="top wrap">
+  <h1>2002 evreni, her ekranda</h1>
+  <p class="dim">Animasyonlu duvar kağıtları ve ekran koruyucular. Saat, simge ve görev çubukları temsilidir; ekrandaki görüntü gerçek dosyadan gelir.</p>
+</header>
+<div class="bar"><div class="wrap">
+  <div class="seg" id="looks" role="group" aria-label="Görünüm">
+    <button data-look="eksi-gece" aria-pressed="true"><i class="sw" style="background:#0d100e;color:#81c14b"></i>Ekşi gece</button>
+    <button data-look="eksi-gunduz" aria-pressed="false"><i class="sw" style="background:#e6eadf;color:#4b8a2c"></i>Ekşi gündüz</button>
+    <button data-look="2002" aria-pressed="false"><i class="sw" style="background:#000;color:#e8d800"></i>2002</button>
+    <button data-look="matrix" aria-pressed="false"><i class="sw" style="background:#000;color:#46d67d"></i>Matrix gözlüğü</button>
+  </div>
+  <label class="pick"><input type="checkbox" id="move" checked> Hareketli</label>
+  <label class="pick">Renk görme
+    <select id="eyes"><option value="">normal</option><option value="protan">protanopi (kırmızı)</option><option value="deutan">döteranopi (yeşil)</option><option value="tritan">tritanopi (mavi)</option><option value="gri">tam renk körlüğü</option></select>
+  </label>
+</div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="protan" color-interpolation-filters="linearRGB"><feColorMatrix values=".152286 1.052583 -.204868 0 0 .114503 .786281 .099216 0 0 -.003882 -.048116 1.051998 0 0 0 0 0 1 0"/></filter>
+<filter id="deutan" color-interpolation-filters="linearRGB"><feColorMatrix values=".367322 .860646 -.227968 0 0 .280085 .672501 .047413 0 0 -.01182 .04294 .968881 0 0 0 0 0 1 0"/></filter>
+<filter id="tritan" color-interpolation-filters="linearRGB"><feColorMatrix values="1.255528 -.076749 -.178779 0 0 -.078411 .930809 .147602 0 0 .004733 .691367 .3039 0 0 0 0 0 1 0"/></filter>
+<filter id="gri" color-interpolation-filters="linearRGB"><feColorMatrix values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/></filter>
+</defs></svg>
+
+<style>
+/* cihaz çerçeveleri */
+.dev{position:relative;display:block;width:var(--w);max-width:100%;padding:0;border:0;background:none;cursor:pointer;text-align:left}
+.scr{position:relative;display:block;aspect-ratio:var(--ar);overflow:hidden;background:var(--bg);container-type:size}
+.scr video,.scr img.k{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+body[data-eyes=protan] .scr :is(video,img.k),body[data-eyes=protan] .zoom img{filter:url(#protan)}
+body[data-eyes=deutan] .scr :is(video,img.k),body[data-eyes=deutan] .zoom img{filter:url(#deutan)}
+body[data-eyes=tritan] .scr :is(video,img.k),body[data-eyes=tritan] .zoom img{filter:url(#tritan)}
+body[data-eyes=gri] .scr :is(video,img.k),body[data-eyes=gri] .zoom img{filter:url(#gri)}
+.bez{display:block;background:#1b1d1c;box-shadow:0 0 0 1px #4a4e4b,0 14px 30px rgba(0,0,0,.35)}
+.monitor .bez{padding:1.4%;border-radius:8px}
+.monitor .foot{display:block;margin:0 auto;width:26%;height:26px;background:linear-gradient(#2a2d2b,#3a3e3b);clip-path:polygon(38% 0,62% 0,64% 78%,100% 78%,100% 100%,0 100%,0 78%,36% 78%)}
+.dizustu .bez{padding:1.6% 1.6% 2%;border-radius:12px 12px 0 0}
+.dizustu .foot{display:block;margin:0 -7%;height:13px;border-radius:2px 2px 12px 12px;background:linear-gradient(#5b605d,#34383a);box-shadow:0 10px 20px rgba(0,0,0,.35)}
+.telefon .bez{padding:3%;border-radius:clamp(22px,11cqw,40px);border-radius:32px}.telefon .scr{border-radius:26px}
+.katlanir-ic .bez{padding:2.2%;border-radius:22px}.katlanir-ic .scr{border-radius:15px}
+.katlanir-ic .scr::after{content:"";position:absolute;inset:0 49.4%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),rgba(0,0,0,.16),transparent)}
+.tablet .bez{padding:2.6%;border-radius:22px}.tablet .scr{border-radius:9px}
+.saat .bez{padding:7%;border-radius:32%/27%}.saat .scr{border-radius:26%/22%}
+.saat-yuvarlak .bez{padding:7%;border-radius:50%}.saat-yuvarlak .scr{border-radius:50%}
+.saat::before,.saat::after,.saat-yuvarlak::before,.saat-yuvarlak::after{content:"";display:block;margin:0 auto;width:66%;height:34px;background:#26292a}
+.saat::before,.saat-yuvarlak::before{border-radius:8px 8px 0 0;clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
+.saat::after,.saat-yuvarlak::after{border-radius:0 0 8px 8px;clip-path:polygon(0 0,100% 0,88% 100%,12% 100%)}
+/* temsili arayüz */
+.ui{position:absolute;inset:0;color:var(--ui);font-family:system-ui,sans-serif;pointer-events:none;line-height:1.1}
+:where(.ui i){display:block;font-style:normal}
+.lock{position:absolute;left:0;right:0;top:9.5cqh;text-align:center}
+.lock .d{font-size:4.6cqmin;opacity:.92}.lock .t{font-size:24cqmin;font-weight:600;letter-spacing:-.02em}
+.tablet .lock,.katlanir-ic .lock{top:7cqh}.tablet .lock .t,.katlanir-ic .lock .t{font-size:16cqmin}.tablet .lock .d,.katlanir-ic .lock .d{font-size:3cqmin}
+.pill{position:absolute;top:1.6cqh;left:50%;translate:-50%;width:29cqw;height:3.4cqh;border-radius:9cqw;background:#000}
+.hole{position:absolute;top:1.7cqh;left:50%;translate:-50%;width:5.4cqw;aspect-ratio:1;border-radius:50%;background:#000;box-shadow:0 0 0 1px #222}
+.corner{position:absolute;bottom:4.5cqh;width:12cqw;aspect-ratio:1;border-radius:50%;background:rgba(127,127,127,.32)}
+.lock+.corner{left:10cqw}.corner+.corner{right:10cqw}
+.home{position:absolute;bottom:1.2cqh;left:33cqw;right:33cqw;height:.55cqh;border-radius:9px;background:var(--ui);opacity:.75}
+.task{position:absolute;left:0;right:0;bottom:0;height:max(4.6cqh,16px);background:var(--bar);display:flex;align-items:center;justify-content:center;gap:.8cqmin}
+.task s{width:max(2.7cqmin,9px);aspect-ratio:1;border-radius:22%;background:var(--ui);opacity:.55}.task s:first-child{opacity:.95;background:var(--acc)}
+.task em{position:absolute;right:1.4cqw;font:600 max(2cqmin,9px)/1 system-ui,sans-serif}
+.icons{position:absolute;left:1.6cqw;top:3cqh;display:grid;gap:3cqh}.icons s{width:max(4.4cqmin,13px);aspect-ratio:1;border-radius:18%;background:rgba(127,127,127,.42);border:1px solid rgba(255,255,255,.22)}
+.menu{position:absolute;left:0;right:0;top:0;height:max(3cqh,12px);background:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 1.4cqw;font:600 max(1.8cqmin,8px)/1 system-ui,sans-serif}
+.dock{position:absolute;left:50%;translate:-50%;bottom:1.4cqh;height:max(6.4cqh,20px);padding:0 1cqw;border-radius:1.4cqw;background:var(--bar);display:flex;align-items:center;gap:.9cqmin}
+.dock s{height:70%;aspect-ratio:1;border-radius:24%;background:var(--ui);opacity:.5}.dock s:nth-child(2){background:var(--acc);opacity:.95}
+.side{position:absolute;left:.7cqw;top:50%;translate:0 -50%;padding:1cqh .5cqw;border-radius:1cqw;background:var(--bar);display:grid;gap:1.1cqh}.side s{width:max(3cqmin,10px);aspect-ratio:1;border-radius:24%;background:var(--ui);opacity:.5}.side s:first-child{background:var(--acc);opacity:.95}
+.watch{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.watch .t{font-size:27cqmin;font-weight:600;letter-spacing:-.02em;text-shadow:0 0 6cqmin var(--bg),0 0 3cqmin var(--bg)}.watch .d{font-size:8cqmin;text-shadow:0 0 3cqmin var(--bg)}
+/* sıra */
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:end;gap:0 14px;padding-block:26px 40px}
+.hero .dev{--w:100%}
+.hero>:nth-child(1){grid-column:1/8;grid-row:1}.hero>:nth-child(2){grid-column:7/11;grid-row:1;z-index:1}.hero>:nth-child(3){grid-column:11/13;grid-row:1;z-index:2}
+@media(max-width:700px){.hero{gap:18px 14px}.hero>:nth-child(1){grid-column:1/13}.hero>:nth-child(2){grid-column:1/9;grid-row:2}.hero>:nth-child(3){grid-column:9/13;grid-row:2}}
+</style>
+<div class="wrap hero" id="hero"></div>
+
+<style>
+.os{display:flex;gap:6px;flex-wrap:wrap;padding:6px 0 26px}
+.grp{border-top:1px solid var(--line);padding:34px 0 40px}
+.grp header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 40px;margin-bottom:28px;align-items:start}
+.grp header p{margin:0}
+.row{display:flex;flex-wrap:wrap;gap:34px 30px;align-items:flex-end}
+figure{margin:0;max-width:100%}.row figure:has(.dizustu){padding:0 min(35px,5vw)}
+figcaption{margin-top:14px;font-size:15px;line-height:1.35}
+figcaption b{display:block;font-size:17px}
+@media(max-width:700px){.grp header{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+  <div class="os" id="os" role="group" aria-label="İşletim sistemi"></div>
+  <div id="groups"></div>
+</main>
+
+<style>
+.savers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.savers img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.savers h3,.num h3{margin:12px 0 4px;font-size:20px}
+.savers p{font-size:16px}
+.num{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:30px 40px}
+.big{font-size:44px;line-height:1;font-weight:700;color:var(--acc);display:block;font-variant-numeric:tabular-nums}
+.num p{font-size:16px;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;max-width:760px;font-variant-numeric:tabular-nums;margin-top:26px}th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line)}th,td{white-space:nowrap}th:first-child,td:first-child{white-space:normal;text-align:left;padding-left:0}th{font-weight:600;color:var(--dim)}
+@media(max-width:860px){.savers{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 5px}}
+</style>
+<div class="wrap">
+  <section class="grp">
+    <header><h2>Ekran koruyucular</h2><p class="dim">Video değiller; haritayı her ekranda kendi çözünürlüğünde anlık çizerler. Prizde 60, pilde 30 fps. Sistemde hareket azaltma açıksa ya da pil tasarrufu devredeyse dururlar.</p></header>
+    <div class="savers" id="savers"></div>
+  </section>
+  <section class="grp">
+    <header><h2>Ölçümler</h2><p class="dim">Üretilen dosyalar tek tek ölçüldü. Rapor: <code>wallpapers/denetim-raporu.md</code>.</p></header>
+    <div class="num" id="num"></div>
+    <table id="cost"></table>
+  </section>
+  <footer class="grp dim"><p>Kişisel kullanım içindir. 2002 verisi ve çizimi: Sedat Kapanoğlu (ssg). Resmi bir ekşi sözlük ürünü değildir. <a href="https://github.com/sonergonul/eksi-universe">Kaynak kodu</a></p></footer>
+</div>
+
+<style>
+dialog{width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:22px;border-radius:4px;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog h3{margin:0 48px 14px 0;font-size:26px;line-height:1.1}
+dialog .x{position:absolute;right:12px;top:12px;width:44px;height:44px;border:1px solid var(--line);background:none;border-radius:3px;cursor:pointer;font-size:20px}
+.zoom img{display:block;max-width:100%;height:auto;margin:0 auto}
+.zoom{margin:0 0 6px;border:1px solid var(--line)}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:16px 0 0}dt{color:var(--dim)}dd{margin:0;overflow-wrap:anywhere}
+</style>
+<dialog id="box"><button class="x" aria-label="Kapat">✕</button><h3></h3><div class="zoom"><img alt=""></div><p class="dim" style="font-size:15px">60 fps dosyasının bir karesinden, küçültülmeden alınmış kesit.</p><dl></dl></dialog>
+
+<script src="veri.js"></script>
+<script>
+{
+const V = window.VERI, $ = (s) => document.querySelector(s), body = document.body;
+const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+let look = "eksi-gece", moving = !reduce.matches, os = "";
+$("#move").checked = moving;
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const squares = (n) => "<s></s>".repeat(n);
+const oranlar = { "1:1": 1, "16:9": 16 / 9, "9:16": 9 / 16, "16:10": 1.6, "21:9": 3440 / 1440, "4:3": 4 / 3 };
+const ratio = (d) => {
+  const r = d.w / d.h;
+  for (const [name, v] of Object.entries(oranlar)) if (Math.abs(r - v) / v < 0.012) return name;
+  return r >= 1 ? `${r.toFixed(2).replace(".", ",")}:1` : `1:${(1 / r).toFixed(2).replace(".", ",")}`;
+};
+const ui = (d) => {
+  const lock = `<i class="lock"><i class="d">22 Aralık Salı</i><i class="t">21:48</i></i>`;
+  if (d.f === "telefon") return `${lock}<i class="corner"></i><i class="corner"></i><i class="home"></i><i class="${d.os === "ios" ? "pill" : "hole"}"></i>`;
+  if (d.f === "tablet" || d.f === "katlanir-ic") return `${lock}<i class="home"></i>`;
+  if (d.f.startsWith("saat")) return `<i class="watch"><i class="t">21:48</i><i class="d">22 Ara</i></i>`;
+  if (d.os === "macos") return `<i class="menu"><span>●&nbsp; Dosya &nbsp; Düzen &nbsp; Görüntü</span><span>22 Ara Sal 21:48</span></i><i class="dock">${squares(9)}</i>`;
+  if (d.os === "linux") return `<i class="menu"><span>●</span><span>22 Ara 21:48</span><span>▾</span></i><i class="side">${squares(6)}</i>`;
+  return `<i class="icons">${squares(4)}</i><i class="task">${squares(8)}<em>21:48</em></i>`;
+};
+const width = (d) => {
+  const r = d.w / d.h;
+  if (d.f === "monitor") return r > 2 ? 760 : r < 1 ? 250 : 540;
+  return { dizustu: 500, telefon: r < 0.55 ? 200 : 250, "katlanir-ic": r > 1 ? 440 : 330, tablet: 460, saat: 150, "saat-yuvarlak": 160 }[d.f];
+};
+const media = (d) => `medya/${d.w}x${d.h}-${look}`;
+// Yayınlanan sürümde görseller görünüm başına tek JSON'da toplanır (VERI.paket); klasörden açılınca tek tek dosyadır.
+const packs = {};
+const picture = async (d, kind) => {
+  if (!V.paket) return `${media(d)}${kind === "kesit" ? "-kesit" : ""}.webp`;
+  const file = `medya/${kind}-${look}.json`, name = `${d.w}x${d.h}`;
+  packs[file] ??= fetch(file).then((r) => r.json());
+  return `data:image/webp;base64,${(await packs[file]).find((x) => x.olcu === name).webp}`;
+};
+const device = (d, i, extra = "") =>
+  `<button class="dev ${d.f}" data-i="${i}" style="--w:${width(d)}px;--ar:${d.w}/${d.h}${extra}" aria-label="${esc(d.ad)}, ${d.w}×${d.h}, ayrıntılar"><span class="bez"><span class="scr"><img class="k" alt=""><video muted loop playsinline disablepictureinpicture preload="none"></video><span class="ui">${ui(d)}</span></span></span><i class="foot"></i></button>`;
+
+const shown = new Set();
+const watch = new IntersectionObserver((entries) => {
+  for (const e of entries) { e.isIntersecting ? shown.add(e.target) : shown.delete(e.target); refresh(e.target); }
+}, { rootMargin: "120px" });
+const refresh = (screen) => {
+  const d = V.cihazlar[screen.closest(".dev").dataset.i], video = screen.querySelector("video"), still = screen.querySelector("img.k"), visible = shown.has(screen);
+  if (visible) {
+    const clip = media(d) + ".mp4", wanted = look;
+    if (still.dataset.look !== wanted) { still.dataset.look = wanted; picture(d, "poster").then((url) => { if (still.dataset.look === wanted) still.src = url; }).catch(() => {}); }
+    if (moving && video.getAttribute("src") !== clip) { video.style.opacity = 0; video.src = clip; video.onplaying = () => (video.style.opacity = 1); }
+  }
+  if (visible && moving) video.play().catch(() => {});
+  else { video.pause(); if (!moving) video.style.opacity = 0; }
+};
+const refreshAll = () => document.querySelectorAll(".scr").forEach(refresh);
+
+const find = (path) => V.cihazlar.findIndex((d) => d.yol === path);
+$("#hero").innerHTML = ["windows/masaustu/4k-uhd-3840x2160", "macos/dizustu/macbook-pro-14-3024x1986", "ios/akilli-telefon/iphone-18-pro-max-1320x2868"].filter((p) => find(p) >= 0).map((p) => device(V.cihazlar[find(p)], find(p))).join("");
+$("#os").innerHTML = [["", "Hepsi"], ...V.sistemler.map((s) => [s.id, s.ad])].map(([id, name]) => `<button data-os="${id}" aria-pressed="${id === ""}">${esc(name)}</button>`).join("");
+$("#groups").innerHTML = V.sistemler.map((s) => `<section class="grp" data-os="${s.id}"><header><h2>${esc(s.ad)}</h2><p class="dim">${esc(s.not)}</p></header><div class="row">${V.cihazlar
+  .map((d, i) => (d.os === s.id ? `<figure>${device(d, i)}<figcaption><b>${esc(d.ad)}</b>${d.w} × ${d.h} · ${ratio(d)}<br><span class="dim">${esc(d.bicim)}, 60 ve 30 fps</span></figcaption></figure>` : "")).join("")}</div></section>`).join("");
+$("#savers").innerHTML = V.koruyucular.map((k) => `<div>${k.gorsel ? `<img src="${k.gorsel}" alt="${esc(k.alt)}" loading="lazy">` : ""}<h3>${esc(k.ad)}</h3><p class="dim">${esc(k.metin)}</p></div>`).join("");
+$("#num").innerHTML = V.olcumler.map((o) => `<div><span class="big">${esc(o.deger)}</span><p>${esc(o.metin)}</p></div>`).join("");
+$("#cost").innerHTML = `<thead><tr><th>Kare başına işlemci süresi (tek çekirdek, donanım hızlandırma kapalı)</th><th>60 fps</th><th>30 fps</th><th>saniyede fark</th></tr></thead><tbody>${V.yuk.map((y) => `<tr><td>${esc(y.ad)}</td><td>${y[60]} ms</td><td>${y[30]} ms</td><td>−%${y.fark}</td></tr>`).join("")}</tbody>`;
+
+document.querySelectorAll(".scr").forEach((s) => watch.observe(s));
+$("#looks").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  look = b.dataset.look; body.dataset.look = look;
+  document.querySelectorAll("#looks button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll(".scr video").forEach((v) => { v.pause(); v.style.opacity = 0; v.removeAttribute("src"); v.load(); });
+  refreshAll();
+});
+$("#move").addEventListener("change", (e) => { moving = e.target.checked; refreshAll(); });
+$("#eyes").addEventListener("change", (e) => (body.dataset.eyes = e.target.value));
+$("#os").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  os = b.dataset.os;
+  document.querySelectorAll("#os button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll("#groups .grp").forEach((g) => (g.hidden = os !== "" && g.dataset.os !== os));
+});
+const box = $("#box");
+document.addEventListener("click", (e) => {
+  const dev = e.target.closest(".dev");
+  if (dev) {
+    const d = V.cihazlar[dev.dataset.i], f = d.dosyalar[look];
+    box.querySelector("h3").textContent = `${d.ad} · ${V.adlar[look]}`;
+    box.querySelector("img").removeAttribute("src");
+    picture(d, "kesit").then((url) => (box.querySelector("img").src = url)).catch(() => {});
+    const rows = [["Sistem", V.sistemler.find((s) => s.id === d.os).ad], ["Çözünürlük", `${d.w} × ${d.h} (${ratio(d)})`], ["Biçim", d.bicim], ["60 fps, akıcı", `${f[60]} MB`], ["30 fps, pil tasarrufu", `${f[30]} MB`], ["Hareketsiz PNG", `${f.png} MB`], ["Klasör", `wallpapers/${d.yol}/`]];
+    box.querySelector("dl").innerHTML = rows.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("");
+    box.showModal();
+  } else if (e.target === box || e.target.closest(".x")) box.close();
+});
+}
+</script>
+</body>
+</html>

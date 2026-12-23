@@ -1,0 +1,85 @@
+# Ekran koruyucuları gerçek Windows, macOS ve Linux makinelerinde çalıştırıp ekran görüntüsü alır.
+# macOS paketi (.saver) yalnızca Mac'te derlenebildiği için burada üretilir: çalışma bitince
+# sayfanın altındaki "Artifacts" bölümünden indirilir.
+
+name: ekran koruyucular
+
+on:
+  push:
+    paths:
+      - "wallpapers/ekran-koruyucu/**"
+      - "wallpapers/uretim/cekirdek/**"
+      - ".github/workflows/ekran-koruyucu.yml"
+  workflow_dispatch: # Actions sekmesindeki "Run workflow" düğmesi
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    name: macOS (.saver)
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: wallpapers/ekran-koruyucu/macos
+    steps:
+      - uses: actions/checkout@v7
+      - name: Derle (Intel ve Apple Silicon)
+        run: sh derle.sh
+      - name: Yükle, birkaç saniye çizdir, kareyi denetle
+        run: ./dene eksi-universe.saver onizleme.png
+      - name: Paketle
+        run: ditto -c -k --keepParent eksi-universe.saver eksi-universe.saver.zip
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: macos-saver
+          path: |
+            wallpapers/ekran-koruyucu/macos/eksi-universe.saver.zip
+            wallpapers/ekran-koruyucu/macos/onizleme.png
+
+  windows:
+    name: Windows (.scr)
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: wallpapers/ekran-koruyucu/windows
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tam ekran çalıştır ve ekran görüntüsü al
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $koruyucu = Start-Process -FilePath .\eksi-universe.scr -ArgumentList "/s" -PassThru
+          Start-Sleep -Seconds 8
+          if ($koruyucu.HasExited) { throw "ekran koruyucu kendiliğinden kapandı ($($koruyucu.ExitCode))" }
+          $alan = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $resim = New-Object System.Drawing.Bitmap $alan.Width, $alan.Height
+          [System.Drawing.Graphics]::FromImage($resim).CopyFromScreen($alan.Location, [System.Drawing.Point]::Empty, $alan.Size)
+          $resim.Save("$PWD\onizleme.png")
+          Stop-Process -Id $koruyucu.Id
+          $parlak = 0
+          for ($y = 0; $y -lt $resim.Height; $y += 5) { for ($x = 0; $x -lt $resim.Width; $x += 5) { if ($resim.GetPixel($x, $y).G -gt 50) { $parlak++ } } }
+          Write-Host "$($resim.Width)x$($resim.Height), parlak örnek: $parlak"
+          if ($parlak -lt 200) { throw "ekran boş görünüyor" }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: windows-goruntu
+          path: wallpapers/ekran-koruyucu/windows/onizleme.png
+
+  linux:
+    name: Linux
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: wallpapers/ekran-koruyucu/linux
+    steps:
+      - uses: actions/checkout@v7
+      - name: Derle
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends gcc libx11-dev libxext-dev xvfb
+          sh derle.sh
+      - name: Sanal ekranda çalıştır
+        run: xvfb-run -s "-screen 0 1920x1080x24" ./eksi-universe --kare 120 --gorunum matrix
