@@ -27,6 +27,7 @@ static const EvLook kMix[] = { EV_MATRIX, EV_EKSI_GECE, EV_2002 };
   int _width, _height, _look, _fps, _stillLook;
   CFTimeInterval _start, _checked;
   NSInteger _lookChoice, _fpsChoice; /* 0: karışık / otomatik */
+  CALayer *_canvas; /* harita buraya çizilir; görünümün kendi katmanının içeriğini macOS yönetiyor ve üstüne yazabiliyor */
   NSWindow *_sheet;
   NSPopUpButton *_lookMenu, *_fpsMenu;
 }
@@ -48,7 +49,8 @@ static const EvLook kMix[] = { EV_MATRIX, EV_EKSI_GECE, EV_2002 };
     _fpsChoice = [[self settings] integerForKey:@"kareHizi"];
     self.wantsLayer = YES;
     self.layer.backgroundColor = CGColorGetConstantColor(kCGColorBlack);
-    self.layer.contentsGravity = kCAGravityResize;
+    _canvas = [CALayer layer];
+    _canvas.contentsGravity = kCAGravityResize;
     self.animationTimeInterval = 1.0 / 60;
     /* macOS 14'ten beri ekran koruyucu süreci kapanmayıp bellekte kalabiliyor; kapanış bildirimini
      * alınca kendimiz bırakıyoruz. */
@@ -130,7 +132,9 @@ static const EvLook kMix[] = { EV_MATRIX, EV_EKSI_GECE, EV_2002 };
                                    NULL, false, kCGRenderingIntentDefault);
   [CATransaction begin];
   [CATransaction setDisableActions:YES];
-  self.layer.contents = (__bridge id)image;
+  if (_canvas.superlayer != self.layer) [self.layer addSublayer:_canvas];
+  _canvas.frame = self.layer.bounds;
+  _canvas.contents = (__bridge id)image;
   [CATransaction commit];
   [self updateFade:now];
   CGImageRelease(image);
@@ -145,7 +149,7 @@ static const EvLook kMix[] = { EV_MATRIX, EV_EKSI_GECE, EV_2002 };
   if (!_lookChoice && left < kFadeSeconds) level = left / kFadeSeconds;
   [CATransaction begin];
   [CATransaction setDisableActions:YES];
-  self.layer.opacity = (float)(level * level * (3 - 2 * level));
+  _canvas.opacity = (float)(level * level * (3 - 2 * level));
   [CATransaction commit];
 }
 

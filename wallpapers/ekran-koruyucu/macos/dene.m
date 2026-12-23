@@ -29,9 +29,13 @@ int main(int argc, const char **argv) {
       frames++;
       [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:0.001]];
     }
-    CGImageRef image = (__bridge CGImageRef)saver.layer.contents;
-    if (!image) { NSLog(@"kare yok"); return 1; }
-    NSBitmapImageRep *bitmap = [[NSBitmapImageRep alloc] initWithCGImage:image];
+    /* Ekranda görünen sonucu al: görünümün bütün katmanları üst üste, sönme dahil */
+    NSBitmapImageRep *bitmap = [[NSBitmapImageRep alloc] initWithBitmapDataPlanes:NULL pixelsWide:(NSInteger)frame.size.width pixelsHigh:(NSInteger)frame.size.height bitsPerSample:8
+                                                                 samplesPerPixel:4 hasAlpha:YES isPlanar:NO colorSpaceName:NSDeviceRGBColorSpace bytesPerRow:0 bitsPerPixel:0];
+    NSGraphicsContext *context = [NSGraphicsContext graphicsContextWithBitmapImageRep:bitmap];
+    if (!context) { NSLog(@"çizim alanı açılamadı"); return 1; }
+    [saver.layer renderInContext:context.CGContext];
+    [context flushGraphics];
     NSUInteger lit = 0;
     for (NSInteger y = 0; y < bitmap.pixelsHigh; y += 7)
       for (NSInteger x = 0; x < bitmap.pixelsWide; x += 7) lit += [bitmap colorAtX:x y:y].greenComponent > 0.2;
