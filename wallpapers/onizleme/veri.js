@@ -1069,7 +1069,7 @@ window.VERI = {
    "ad": "Windows (.scr)",
    "gorsel": "medya/koruyucu-windows.webp",
    "alt": "Windows ekran koruyucusu ve ayar penceresi",
-   "metin": "Tek dosya, kurulum gerektirmez. Tuş, fare ya da dokunuşla kapanır. Tam ekran, küçük önizleme, ayar penceresi ve hareket azaltma Wine üzerinde denendi; birden çok monitörle ve gerçek Windows'ta henüz denenmedi."
+   "metin": "Tek dosya, kurulum gerektirmez. Tuş, fare ya da dokunuşla kapanır. Tam ekran, küçük önizleme, ayar penceresi ve hareket azaltma Wine üzerinde denendi, tam ekran ayrıca gerçek Windows'ta çalıştırıldı. Birden çok monitörle henüz denenmedi."
   },
   {
    "ad": "Linux",
@@ -1081,7 +1081,7 @@ window.VERI = {
    "ad": "macOS (.saver)",
    "gorsel": "medya/koruyucu-macos.webp",
    "alt": "macOS ekran koruyucusunun kullandığı çizim, MacBook Pro 14 ölçüsünde",
-   "metin": "Kaynak kodu hazır; paket, GitHub Actions'taki gerçek bir Mac'te derlenip denenir. Buradaki görüntü aynı çizim kodundan alındı, Mac'ten değil."
+   "metin": "Paket, GitHub Actions'taki gerçek bir Mac'te derlendi ve denendi. Buradaki görüntü aynı çizim kodundan alındı, Mac'ten değil."
   }
  ]
 };

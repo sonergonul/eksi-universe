@@ -2,6 +2,8 @@
 
 2002 bkz evreninin ekşi, 2002 ve matrix görünümlerinden üretilmiş animasyonlu duvar kağıtları ve ekran koruyucular.
 
+**İndir:** [en son sürüm](https://github.com/sonergonul/eksi-universe/releases/latest). Duvar kağıtları işletim sistemine göre, ekran koruyucular ayrı zip'lerde.
+
 ![Bütün cihazlarda genel bakış](onizleme/genel-bakis.jpg)
 
 Hepsini kendi cihazının çerçevesinde görmek için `onizleme/index.html` dosyasını tarayıcıda aç. Repoyu yeni klonladıysan önce [yeniden üretmelisin](#yeniden-üretmek), videolar ve galeri görüntüleri git'te tutulmuyor.
@@ -53,7 +55,7 @@ Ekranın listede yoksa en-boy oranı aynı olan bir üst çözünürlüğü seç
 
 ### macOS
 
-- **Ekran koruyucu:** Mac'te `sh ekran-koruyucu/macos/derle.sh` paketi oluşturur; `eksi-universe.saver` dosyasına çift tıkla. GitHub Actions'taki "ekran koruyucular" çalışması da hazır paketi verir. İndirilen paketi macOS açmazsa Terminal'de: `xattr -dr com.apple.quarantine ~/Downloads/eksi-universe.saver`
+- **Ekran koruyucu:** [Releases](https://github.com/sonergonul/eksi-universe/releases/latest) sayfasından `ekran-koruyucu-macos.zip` dosyasını indirip aç, `eksi-universe.saver` dosyasına çift tıkla. macOS açmazsa Terminal'de: `xattr -dr com.apple.quarantine ~/Downloads/eksi-universe.saver`. Kendin derlemek istersen Mac'te `sh ekran-koruyucu/macos/derle.sh`.
 - **Duvar kağıdı:** PNG'yi Sistem Ayarları → Duvar Kağıdı'ndan seç. Video için üçüncü parti bir uygulama gerekir.
 
 ### Linux
@@ -99,7 +101,7 @@ python wallpapers/uretim/denetle.py         # her dosyayı ölçer
 python wallpapers/uretim/onizleme_uret.py   # galeri
 ```
 
-Gerekenler: gcc, ffmpeg (libx264, libx265, libsvtav1) ve `pip install pillow numpy fonttools brotli`. Videolar toplam 1,8 GB olduğu için `.gitignore`'da; paylaşmak için uygun yer GitHub Releases.
+Gerekenler: gcc, ffmpeg (libx264, libx265, libsvtav1) ve `pip install pillow numpy fonttools brotli`. Videolar toplam yaklaşık 2 GB olduğu için git'te değil, [Releases](https://github.com/sonergonul/eksi-universe/releases/latest) sayfasında.
 
 ## Lisans
 

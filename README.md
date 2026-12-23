@@ -159,6 +159,8 @@ Gerçek cihazda tarayıcı çubukları yüzünden küçük farklar olabilir.
 
 Ekşi, 2002 ve matrix görünümlerinin Windows, macOS, Linux, ChromeOS, iOS, iPadOS, watchOS ve Android için animasyonlu duvar kağıtları ve ekran koruyucuları [wallpapers](wallpapers/README.md) klasöründe. Kişisel kullanım içindir.
 
+**Hazır dosyalar:** [en son sürümü indir](https://github.com/sonergonul/eksi-universe/releases/latest)
+
 ## Kurulum
 
 [Node.js](https://nodejs.org/) 22 ya da üstü gerekli:
